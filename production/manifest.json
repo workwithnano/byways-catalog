@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "2026.11.22.1",
-  "publishedAt": "2026-11-22T03:51:38Z",
+  "catalogVersion": "2026.12.08.1",
+  "publishedAt": "2026-12-08T06:23:13Z",
   "minimumAppBuild": 1,
   "format": "single",
   "files": [
     {
       "id": "catalog",
       "kind": "catalog",
-      "path": "releases/2026.11.22.1/catalog.json",
-      "byteCount": 1491354,
-      "sha256": "f1043dcf06bd9a997638eae70711ce239807a34a9ac9df8d728f853df280afc8"
+      "path": "releases/2026.12.08.1/catalog.json",
+      "byteCount": 1491603,
+      "sha256": "0b726e0f49bc526228f7488ea5ab6aef7c321dec0c2171af05e2f6afa345808b"
     }
   ]
 }
