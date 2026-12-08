@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "2026.12.08.1",
+  "publishedAt": "2026-12-08T06:23:13Z",
+  "minimumAppBuild": 1,
+  "format": "single",
+  "files": [
+    {
+      "id": "catalog",
+      "kind": "catalog",
+      "path": "releases/2026.12.08.1/catalog.json",
+      "byteCount": 1491603,
+      "sha256": "0b726e0f49bc526228f7488ea5ab6aef7c321dec0c2171af05e2f6afa345808b"
+    }
+  ]
+}
