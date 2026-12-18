@@ -1,0 +1,4657 @@
+{
+  "schemaVersion": 1,
+  "quizVersion": "2026.12.18.1",
+  "publishedAt": "2026-12-18T10:11:40Z",
+  "quizzes": [
+    {
+      "episodeID": "but-why-e0001",
+      "notification": {
+        "atSeconds": 1710,
+        "beforeEndSeconds": 121
+      },
+      "questions": [
+        {
+          "id": "but-why-e0001-q1",
+          "prompt": "What has to happen fast to something soft, like poop, for it to become a fossil?",
+          "choices": [
+            "It has to dry out in the sun",
+            "It has to be buried under mud or sand",
+            "It has to freeze in ice",
+            "It has to be eaten by tiny animals"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "but-why-e0001-q2",
+          "prompt": "What were fossil hunters Cope and Marsh doing that led them to find so many dinosaurs?",
+          "choices": [
+            "Working together on one big dig",
+            "Looking for gold in the same hills",
+            "Teaching kids how to dig",
+            "Competing to find the most and biggest fossils"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "but-why-e0003",
+      "notification": {
+        "atSeconds": 1710,
+        "beforeEndSeconds": 66
+      },
+      "questions": [
+        {
+          "id": "but-why-e0003-q1",
+          "prompt": "What did the ancestor of dinosaurs probably look like?",
+          "choices": [
+            "A big lizard with wings",
+            "A small furry mammal",
+            "A skinny crocodile that could walk on two legs",
+            "A giant turtle with a long tail"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "but-why-e0003-q2",
+          "prompt": "How do scientists know that some dinosaurs had feathers?",
+          "choices": [
+            "They found feathers inside dinosaur eggs",
+            "They found fossil skeletons with feathers attached",
+            "Ancient people drew feathered dinosaurs",
+            "They watched birds hatch from fossil eggs"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "but-why-e0005",
+      "notification": {
+        "atSeconds": 2790,
+        "beforeEndSeconds": 88
+      },
+      "questions": [
+        {
+          "id": "but-why-e0005-q1",
+          "prompt": "Why do stars look like they twinkle?",
+          "choices": [
+            "The stars are blinking on and off",
+            "Clouds of dust in space flicker",
+            "Moving air in Earth's atmosphere wiggles the light",
+            "The Moon's light bounces off them"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "but-why-e0005-q2",
+          "prompt": "Why does the North Star, Polaris, seem to stay in one place all night?",
+          "choices": [
+            "It is the closest star to Earth",
+            "It is the brightest star in the sky",
+            "It never moves through space at all",
+            "It sits almost straight above Earth's north pole"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "but-why-e0008",
+      "notification": {
+        "atSeconds": 2700,
+        "beforeEndSeconds": 73
+      },
+      "questions": [
+        {
+          "id": "but-why-e0008-q1",
+          "prompt": "What did the Sun and the planets first form out of?",
+          "choices": [
+            "A giant cloud of gas and dust",
+            "A huge ball of ice that cracked apart",
+            "A giant planet that broke into pieces",
+            "A great ball of fire that cooled down"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "but-why-e0008-q2",
+          "prompt": "Why does Mars look red?",
+          "choices": [
+            "Red oceans cover most of it",
+            "Its volcanoes keep spilling out red lava",
+            "The Sun turns its sky red",
+            "Iron in its sand and rocks has rusted"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "but-why-e0010",
+      "notification": {
+        "atSeconds": 1850,
+        "beforeEndSeconds": 103
+      },
+      "questions": [
+        {
+          "id": "but-why-e0010-q1",
+          "prompt": "Why is sound such a good way for animals to send a message?",
+          "choices": [
+            "Sound can be heard only by their own kind",
+            "Sound lasts longer than smell",
+            "Sound goes around trees and other things",
+            "Sound is easy to hide from enemies"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "but-why-e0010-q2",
+          "prompt": "What do dolphins do that helps them tell each other apart?",
+          "choices": [
+            "Wave their fins",
+            "Swim in special patterns",
+            "Give themselves names",
+            "Change color"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "but-why-e0016",
+      "notification": {
+        "atSeconds": 1470,
+        "beforeEndSeconds": 69
+      },
+      "questions": [
+        {
+          "id": "but-why-e0016-q1",
+          "prompt": "What did Glen Bell sell before he started Taco Bell?",
+          "choices": [
+            "Ice cream",
+            "Pizza",
+            "Hot dogs",
+            "Hamburgers"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "but-why-e0016-q2",
+          "prompt": "What does soaking corn in limewater, called nixtamalization, do for the corn?",
+          "choices": [
+            "It makes the corn easier to digest",
+            "It makes the corn sweeter",
+            "It turns the corn purple",
+            "It makes the corn grow faster"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "but-why-e0021",
+      "notification": {
+        "atSeconds": 1590,
+        "beforeEndSeconds": 62
+      },
+      "questions": [
+        {
+          "id": "but-why-e0021-q1",
+          "prompt": "What happens to a whistle when you move your tongue forward?",
+          "choices": [
+            "The note goes higher",
+            "The note goes lower",
+            "The whistle gets quieter",
+            "The whistle stops"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "but-why-e0021-q2",
+          "prompt": "Why do some people think it is bad luck to whistle in a theater?",
+          "choices": [
+            "Whistling scares the actors",
+            "Whistles were once signals to drop scenery",
+            "Whistling is too loud for the audience",
+            "Whistling brings stage fright"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "but-why-e0022",
+      "notification": {
+        "atSeconds": 3240,
+        "beforeEndSeconds": 113
+      },
+      "questions": [
+        {
+          "id": "but-why-e0022-q1",
+          "prompt": "What does the flute player say that making a flute sound is like?",
+          "choices": [
+            "Blowing out a candle",
+            "Pulling a spaghetti noodle back out of your mouth",
+            "Humming into a cup",
+            "Whistling through a straw"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "but-why-e0022-q2",
+          "prompt": "What is the white hair on a viola bow taken from?",
+          "choices": [
+            "A rabbit's fur",
+            "A goat's beard",
+            "A sheep's wool",
+            "A horse's tail"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "cautionary-tales-e0001",
+      "notification": {
+        "atSeconds": 2040,
+        "beforeEndSeconds": 120
+      },
+      "questions": [
+        {
+          "id": "cautionary-tales-e0001-q1",
+          "prompt": "What blocked part of the water supply at the Scutari hospital?",
+          "choices": [
+            "A collapsed stone culvert",
+            "A decomposing horse",
+            "A rotting wooden barrel",
+            "A mound of rotting food supplies"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "cautionary-tales-e0001-q2",
+          "prompt": "What did Harford see when he replotted Nightingale's data as a bar chart?",
+          "choices": [
+            "Deaths were already falling before the cleanup began",
+            "Deaths rose sharply after the cleanup",
+            "Deaths stayed the same all winter",
+            "Most deaths came from battle wounds"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "cautionary-tales-e0002",
+      "notification": {
+        "atSeconds": 2130,
+        "beforeEndSeconds": 92
+      },
+      "questions": [
+        {
+          "id": "cautionary-tales-e0002-q1",
+          "prompt": "What pushed Lydia Pinkham into selling her tonic in 1875?",
+          "choices": [
+            "A doctor praised her recipe in the newspapers",
+            "A Boston hospital asked her for supplies",
+            "Her husband died and left debts",
+            "Her husband's real estate gamble failed and money ran out"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "cautionary-tales-e0002-q2",
+          "prompt": "What did Edward Bok point out in his 1905 attack on the Pinkham company?",
+          "choices": [
+            "Its compound contained no herbs at all",
+            "The company held no trademark",
+            "Lydia, who invited letters, had died 22 years earlier",
+            "Its founder had once been jailed for fraud"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "cautionary-tales-e0003",
+      "notification": {
+        "atSeconds": 2160,
+        "beforeEndSeconds": 90
+      },
+      "questions": [
+        {
+          "id": "cautionary-tales-e0003-q1",
+          "prompt": "Elias Howe's machine beat five seamstresses, yet no one bought it. Why?",
+          "choices": [
+            "It was costly and couldn't sew curves or corners",
+            "Seamstress guilds banned it",
+            "It was too noisy for indoor use",
+            "Its patent was challenged at once"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "cautionary-tales-e0003-q2",
+          "prompt": "How did the sewing machine patent war finally end?",
+          "choices": [
+            "Singer bought out every rival",
+            "The patent holders pooled their patents and shared fees",
+            "A court struck down every patent",
+            "Congress rewrote the patent law"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "noble-blood-e0001",
+      "notification": {
+        "atSeconds": 1650,
+        "beforeEndSeconds": 65
+      },
+      "questions": [
+        {
+          "id": "noble-blood-e0001-q1",
+          "prompt": "What led young Joseph to challenge the fencing master Picard to a duel?",
+          "choices": [
+            "Picard had stolen his violin",
+            "Picard had refused to teach him",
+            "Picard had insulted him in public",
+            "Picard had cheated at a match"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "noble-blood-e0001-q2",
+          "prompt": "Why did Saint-Georges never become director of the Paris Opera?",
+          "choices": [
+            "Dancers petitioned the queen against taking his orders",
+            "He turned the job down himself",
+            "The king ran out of money for it",
+            "Mozart took the job first"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "noble-blood-e0002",
+      "notification": {
+        "atSeconds": 1500,
+        "beforeEndSeconds": 93
+      },
+      "questions": [
+        {
+          "id": "noble-blood-e0002-q1",
+          "prompt": "Why did the Duke of Orleans bring Saint-Georges to London in 1787?",
+          "choices": [
+            "To perform for George III's court as a violinist",
+            "To negotiate a loan for the Duke",
+            "To train the Prince's regiment in fencing",
+            "To meet the Prince of Wales, who knew his sword skill"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "noble-blood-e0002-q2",
+          "prompt": "Why was Saint-Georges arrested in September 1793?",
+          "choices": [
+            "He had criticized the Law of Suspects",
+            "He was accused of helping the Girondins",
+            "His ties to Marie Antoinette and the King's Guard",
+            "He had mocked the National Assembly in print"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "noble-blood-e0003",
+      "notification": {
+        "atSeconds": 1740,
+        "beforeEndSeconds": 43
+      },
+      "questions": [
+        {
+          "id": "noble-blood-e0003-q1",
+          "prompt": "Who gave Perkin Warbeck the most money and support, calling him her lost nephew?",
+          "choices": [
+            "Margaret of Burgundy",
+            "Elizabeth of York",
+            "Lady Catherine, a Scottish noble's daughter",
+            "Catherine of Aragon"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "noble-blood-e0003-q2",
+          "prompt": "What did Warbeck do when he heard the king's army was coming for him in Cornwall?",
+          "choices": [
+            "He fought on until he was captured",
+            "He surrendered to the king's scouts",
+            "He hid in a vat of wine",
+            "He fled in the night with sixty horsemen"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "noble-blood-e0004",
+      "notification": {
+        "atSeconds": 1560,
+        "beforeEndSeconds": 38
+      },
+      "questions": [
+        {
+          "id": "noble-blood-e0004-q1",
+          "prompt": "According to the episode, how did her education affect Juana's view of religion?",
+          "choices": [
+            "She became something of a religious skeptic",
+            "She planned to become a nun",
+            "She became a zealous supporter of the Inquisition",
+            "She translated the Bible into Castilian"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "noble-blood-e0004-q2",
+          "prompt": "Though rivals, Ferdinand and Philip secretly agreed on what?",
+          "choices": [
+            "To split Castile and Aragon between them",
+            "To marry Juana's daughter to Ferdinand's heir",
+            "To send Juana to a convent",
+            "That Juana was unfit to rule"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "noble-blood-e0005",
+      "notification": {
+        "atSeconds": 2040,
+        "beforeEndSeconds": 41
+      },
+      "questions": [
+        {
+          "id": "noble-blood-e0005-q1",
+          "prompt": "What did astrology tell young Prince Eric would bring him down?",
+          "choices": [
+            "A great fire",
+            "A foreign queen",
+            "A close friend",
+            "A fair-headed man"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "noble-blood-e0005-q2",
+          "prompt": "What happened to King Eric once his brothers captured Stockholm?",
+          "choices": [
+            "He was imprisoned in a series of castles",
+            "He was sent into exile in Poland",
+            "He fled to England",
+            "He joined a monastery"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "noble-blood-e0006",
+      "notification": {
+        "atSeconds": 2070,
+        "beforeEndSeconds": 52
+      },
+      "questions": [
+        {
+          "id": "noble-blood-e0006-q1",
+          "prompt": "Why was King George III nicknamed Farmer George?",
+          "choices": [
+            "He loved farming and country life",
+            "He grew up on a farm",
+            "He sold crops to fund wars",
+            "He made farmers pay lower taxes"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "noble-blood-e0006-q2",
+          "prompt": "How did Dr Francis Willis treat the king's illness?",
+          "choices": [
+            "With music and quiet company",
+            "With long rests in the countryside",
+            "With restraint, coercion and intimidation",
+            "With a diet of herbal teas"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "noble-blood-e0007",
+      "notification": {
+        "atSeconds": 1710,
+        "beforeEndSeconds": 44
+      },
+      "questions": [
+        {
+          "id": "noble-blood-e0007-q1",
+          "prompt": "How did Edward I punish his son the prince for insulting a bishop?",
+          "choices": [
+            "By sending the prince to Scotland",
+            "By taking the prince's lands",
+            "By locking Gaveston in the Tower",
+            "By exiling Gaveston to France"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "noble-blood-e0007-q2",
+          "prompt": "How did the barons finally get hold of Gaveston?",
+          "choices": [
+            "He was caught trying to flee to France",
+            "He gave himself up at Scarborough Castle",
+            "The king's guards handed him over",
+            "The Earl of Warwick seized him while he was unguarded"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "noble-blood-e0008",
+      "notification": {
+        "atSeconds": 1740,
+        "beforeEndSeconds": 60
+      },
+      "questions": [
+        {
+          "id": "noble-blood-e0008-q1",
+          "prompt": "Corday first planned to kill Marat at a public event. Why did that plan fail?",
+          "choices": [
+            "Her passport was rejected at the city gates",
+            "He had gone into hiding outside Paris",
+            "The festival was canceled at the last minute",
+            "Marat wasn't leaving his house for the celebration"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "noble-blood-e0008-q2",
+          "prompt": "At her trial, what did the Revolutionary Tribunal refuse to believe?",
+          "choices": [
+            "That she had acted entirely alone",
+            "That she had stabbed Marat herself",
+            "That the letter to her father was hers",
+            "That she supported the Girondins"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "noble-blood-e0009",
+      "notification": {
+        "atSeconds": 1770,
+        "beforeEndSeconds": 69
+      },
+      "questions": [
+        {
+          "id": "noble-blood-e0009-q1",
+          "prompt": "What did Émilie du Châtelet write she would do if she were king?",
+          "choices": [
+            "Pay scientists out of the royal treasury",
+            "Ban gambling at court",
+            "Let women share in all the rights of the mind",
+            "Move the court out of Paris"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "noble-blood-e0009-q2",
+          "prompt": "How long did Voltaire say it took Émilie to learn to read English?",
+          "choices": [
+            "About three months",
+            "About fifteen days",
+            "About one year",
+            "About five years"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "noble-blood-e0010",
+      "notification": {
+        "atSeconds": 1710,
+        "beforeEndSeconds": 66
+      },
+      "questions": [
+        {
+          "id": "noble-blood-e0010-q1",
+          "prompt": "What did Edward do to Isabella after Hugh Despenser turned him against her?",
+          "choices": [
+            "Sent her to a convent in France",
+            "Took her lands, servants and children",
+            "Locked her in the Tower",
+            "Gave her title to Despenser's wife"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "noble-blood-e0010-q2",
+          "prompt": "What did Isabella say it would take for her to come back to England?",
+          "choices": [
+            "A public apology from the king",
+            "The destruction of Hugh Despenser",
+            "A crown for her brother",
+            "Her lover's pardon"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "noble-blood-e0011",
+      "notification": {
+        "atSeconds": 1560,
+        "beforeEndSeconds": 39
+      },
+      "questions": [
+        {
+          "id": "noble-blood-e0011-q1",
+          "prompt": "What set off the War of Breton Succession?",
+          "choices": [
+            "Edward III invaded Brittany",
+            "The Duke of Brittany died without an heir",
+            "The pope annulled the duke's marriage",
+            "The duke was captured at Nantes"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "noble-blood-e0011-q2",
+          "prompt": "In the legends, how did Jeanne make sure the French king heard of her raids?",
+          "choices": [
+            "She sent heralds under a black flag to Paris",
+            "She nailed captured banners to the gates of Nantes",
+            "She left two or three survivors to carry the news",
+            "She mailed him a ship's log after each raid"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "noble-blood-e0012",
+      "notification": {
+        "atSeconds": 2785,
+        "beforeEndSeconds": 46
+      },
+      "questions": [
+        {
+          "id": "noble-blood-e0012-q1",
+          "prompt": "What unusual feature did Stede Bonnet insist on having in his ship's captain's quarters?",
+          "choices": [
+            "A library",
+            "A garden",
+            "A chapel",
+            "A music room"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "noble-blood-e0012-q2",
+          "prompt": "What led to Bonnet being found again after he escaped from Charleston?",
+          "choices": [
+            "A crew member told the governor",
+            "A reward poster named his hiding place",
+            "His own ship sailed into the harbor",
+            "A letter he wrote about a sloop was intercepted"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "noble-blood-e0013",
+      "notification": {
+        "atSeconds": 2670,
+        "beforeEndSeconds": 66
+      },
+      "questions": [
+        {
+          "id": "noble-blood-e0013-q1",
+          "prompt": "How soon after arriving in England did Charlotte marry George III?",
+          "choices": [
+            "The next morning",
+            "About six hours",
+            "Three days later",
+            "Two weeks later"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "noble-blood-e0013-q2",
+          "prompt": "What caused the deaths of two of Charlotte's young sons in the early 1780s?",
+          "choices": [
+            "Complications from smallpox inoculation",
+            "A fever caught at the seaside",
+            "A fall from a horse",
+            "Typhus in the royal nursery"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "noble-blood-e0014",
+      "notification": {
+        "atSeconds": 1980,
+        "beforeEndSeconds": 73
+      },
+      "questions": [
+        {
+          "id": "noble-blood-e0014-q1",
+          "prompt": "Why was Idia in danger once her son became Oba in 1504?",
+          "choices": [
+            "Rivals accused her of poisoning the old Oba",
+            "The chiefs had sentenced her for witchcraft",
+            "Custom called for an Oba's mother to be killed",
+            "Her stepsons wanted revenge on her"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "noble-blood-e0014-q2",
+          "prompt": "In the Idah war, diviners read a bird's cry as a warning. What did Idia do?",
+          "choices": [
+            "She prayed at a shrine until the omen passed",
+            "She had the bird shot, and the army fought on",
+            "She sent her son home and took command",
+            "She offered a sacrifice before the battle"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0001",
+      "notification": {
+        "atSeconds": 1980,
+        "beforeEndSeconds": 458
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0001-q1",
+          "prompt": "What did Edward Jenner use to protect the boy James Phipps from smallpox?",
+          "choices": [
+            "Dried smallpox scabs from a patient",
+            "Blood from a horse with a disease called grease",
+            "Material from a cowpox sore on a dairymaid's hand",
+            "Water from a village well"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0001-q2",
+          "prompt": "What was the idea behind ring vaccination in the global smallpox campaign?",
+          "choices": [
+            "Vaccinate only the children in each ring of villages",
+            "Vaccinate everyone in a country in one day",
+            "Vaccinate the people in close contact with a case",
+            "Vaccinate only people who traveled"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0002",
+      "notification": {
+        "atSeconds": 1830,
+        "beforeEndSeconds": 330
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0002-q1",
+          "prompt": "What did medical students in the doctors' clinic do that midwifery students did not?",
+          "choices": [
+            "Delivered babies at night",
+            "Performed autopsies",
+            "Worked without any supervision",
+            "Treated patients on their backs"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0002-q2",
+          "prompt": "What did Semmelweis call the doctors who dismissed his ideas in his open letters?",
+          "choices": [
+            "Fools",
+            "Murderers",
+            "Cowards",
+            "Liars"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0003",
+      "notification": {
+        "atSeconds": 1650,
+        "beforeEndSeconds": 230
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0003-q1",
+          "prompt": "What first put the idea of becoming a doctor in Elizabeth Blackwell's mind?",
+          "choices": [
+            "Her father's work as a sugar refiner",
+            "A teacher who saw her talent for science",
+            "A dying friend who wished she had a woman doctor",
+            "A fever she caught as a child"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0003-q2",
+          "prompt": "What ended Blackwell's plan to become a surgeon?",
+          "choices": [
+            "A hospital refused to hire her",
+            "An eye infection she caught from a patient",
+            "Her marriage in London",
+            "A fire at the school in Paris"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0004",
+      "notification": {
+        "atSeconds": 930,
+        "beforeEndSeconds": 38
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0004-q1",
+          "prompt": "What did John Snow persuade local officials to do to end the Broad Street outbreak?",
+          "choices": [
+            "Take the handle off the Broad Street pump",
+            "Spread lime over the streets",
+            "Boil all the water in Soho",
+            "Close the local brewery"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0004-q2",
+          "prompt": "What finally pushed London to modernize its sewers?",
+          "choices": [
+            "A hot summer when sewage stink took over the city",
+            "A new law about drinking water",
+            "A visit from Queen Victoria",
+            "A report from a famous doctor"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0005",
+      "notification": {
+        "atSeconds": 2520,
+        "beforeEndSeconds": 151
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0005-q1",
+          "prompt": "Why was mold able to grow on Fleming's famous dish?",
+          "choices": [
+            "It was kept in a freezer",
+            "It was washed with the wrong soap",
+            "It was fed bread mold on purpose",
+            "It sat on a bench instead of in the warm incubator"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0005-q2",
+          "prompt": "Where was the mold strain that made the most penicillin found?",
+          "choices": [
+            "In soil sent by the Army",
+            "In a jar on Fleming's shelf",
+            "On a moldy cantaloupe at a local fruit market",
+            "On bread in a farmer's kitchen"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0006",
+      "notification": {
+        "atSeconds": 1710,
+        "beforeEndSeconds": 201
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0006-q1",
+          "prompt": "As her hearing faded, how did Helen Taussig tell heart murmurs apart?",
+          "choices": [
+            "By feeling them with her hands and fingers",
+            "By asking colleagues to listen for her",
+            "By reading printed charts of each pulse",
+            "By relying on patients' own descriptions"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0006-q2",
+          "prompt": "What did Taussig suggest a surgeon could do for children short of oxygen?",
+          "choices": [
+            "Replace a damaged valve with a mechanical one",
+            "Close the hole between the two ventricles",
+            "Build a new vessel to send more blood to the lungs",
+            "Cut away the narrowed pulmonary valve"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0007",
+      "notification": {
+        "atSeconds": 1470,
+        "beforeEndSeconds": 415
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0007-q1",
+          "prompt": "Why did Dr Whipple urge Virginia Apgar to move from surgery to anesthesiology?",
+          "choices": [
+            "The hospital was closing its surgery wing",
+            "He thought she had failed her surgery exams",
+            "He feared she would struggle to find surgery work",
+            "Surgeons were paid too little"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0007-q2",
+          "prompt": "After her public health degree, what did Apgar work on for the March of Dimes?",
+          "choices": [
+            "Preventing and treating birth defects",
+            "Training nurse anesthetists",
+            "Building a polio vaccine",
+            "Writing a textbook on anesthesia"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0008",
+      "notification": {
+        "atSeconds": 1530,
+        "beforeEndSeconds": 250
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0008-q1",
+          "prompt": "Why did Heloise at first refuse to marry Abelard?",
+          "choices": [
+            "She had promised to marry someone else",
+            "Her uncle had forbidden any wedding",
+            "She wanted to become a nun first",
+            "She did not want to harm his career and reputation"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0008-q2",
+          "prompt": "According to Heloise's letters, why had she become a nun?",
+          "choices": [
+            "Her uncle forced her to",
+            "She loved Abelard, not God",
+            "She wanted to teach languages",
+            "She had no money left"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0009",
+      "notification": {
+        "atSeconds": 1560,
+        "beforeEndSeconds": 140
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0009-q1",
+          "prompt": "Why did Christine de Pizan decide to earn a living as a writer?",
+          "choices": [
+            "Her king ordered her to write",
+            "She was widowed with a family to support and did not remarry",
+            "Her father left her a printing press",
+            "Her husband was a famous poet"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0009-q2",
+          "prompt": "In the Book of the City of Ladies, which three figures visit the character Christine?",
+          "choices": [
+            "Reason, Rectitude and Justice",
+            "Beauty, Generosity and Honesty",
+            "Wisdom, Courage and Mercy",
+            "Faith, Hope and Charity"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0010",
+      "notification": {
+        "atSeconds": 2100,
+        "beforeEndSeconds": 284
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0010-q1",
+          "prompt": "How did Émilie get around a Paris café's rule against women?",
+          "choices": [
+            "Voltaire ordered food for her",
+            "She bribed the café owner",
+            "She bought a share in the café",
+            "She wore men's clothes there"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0010-q2",
+          "prompt": "What did Émilie race to finish before her baby was born?",
+          "choices": [
+            "Her essay on the nature and spread of fire",
+            "Her translation and commentary on Newton's Principia",
+            "Her book Institutions of Physics",
+            "Her translation of The Fable of the Bees"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0011",
+      "notification": {
+        "atSeconds": 1830,
+        "beforeEndSeconds": 148
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0011-q1",
+          "prompt": "What did Baret tell the captain when he questioned her about her sex?",
+          "choices": [
+            "That she was a eunuch",
+            "That she was Commerson's cousin",
+            "That she was a runaway cabin boy",
+            "That she was a surgeon's apprentice"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0011-q2",
+          "prompt": "Where did the expedition leave Baret and Commerson behind?",
+          "choices": [
+            "Tahiti",
+            "Madagascar",
+            "Mauritius",
+            "Rio de Janeiro"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0012",
+      "notification": {
+        "atSeconds": 1350,
+        "beforeEndSeconds": 160
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0012-q1",
+          "prompt": "What did Léonard use to whiten his hair on his first day in Paris, lacking wig powder?",
+          "choices": [
+            "Wig powder borrowed from Fremont",
+            "Leftover baking flour",
+            "Chalk dust from the street",
+            "Ground rice"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0012-q2",
+          "prompt": "How did Léonard solve Marie Antoinette's dislike of bonnets on cold walks?",
+          "choices": [
+            "He designed a lighter, smaller bonnet",
+            "He tucked her hair under a silk scarf",
+            "He wove sheer fabric into her hairstyle",
+            "He shortened her hair so she felt warmer"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0013",
+      "notification": {
+        "atSeconds": 1500,
+        "beforeEndSeconds": 163
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0013-q1",
+          "prompt": "What did Léonard suggest when Marie Antoinette began losing her hair?",
+          "choices": [
+            "A larger wig over her own hair",
+            "A lace cap to cover the thinning",
+            "Dyeing it darker with a new tonic",
+            "A shorter, layered cut with curls"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0013-q2",
+          "prompt": "Instead of the theater he wanted, what job was Léonard given after the monarchy returned?",
+          "choices": [
+            "Orderer General of State Funerals",
+            "Master of the King's Wardrobe",
+            "Keeper of the Tuileries Gardens",
+            "Director of the Paris Opera"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0014",
+      "notification": {
+        "atSeconds": 2130,
+        "beforeEndSeconds": 346
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0014-q1",
+          "prompt": "What is Olympe's play The Happy Shipwreck often described as?",
+          "choices": [
+            "The first French play written by a woman",
+            "The first explicitly abolitionist play in French",
+            "The first French play with an all-female cast",
+            "The first play staged at the Comédie-Française"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0014-q2",
+          "prompt": "Whom did Olympe dedicate her Declaration of the Rights of Woman to?",
+          "choices": [
+            "Marie Antoinette",
+            "Louis XVI",
+            "Madame de Montesson",
+            "Maximilien Robespierre"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0015",
+      "notification": {
+        "atSeconds": 2130,
+        "beforeEndSeconds": 123
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0015-q1",
+          "prompt": "Which vegetable did Appert find hardest to can?",
+          "choices": [
+            "Asparagus",
+            "Artichokes",
+            "Cauliflower",
+            "Peas"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0015-q2",
+          "prompt": "Who was the main buyer of early tin-plated iron cans made in England?",
+          "choices": [
+            "Wealthy families",
+            "Grocers in London",
+            "The Royal Navy",
+            "The French army"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0016",
+      "notification": {
+        "atSeconds": 2010,
+        "beforeEndSeconds": 291
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0016-q1",
+          "prompt": "How did the Diorama make its huge paintings seem to come alive?",
+          "choices": [
+            "Magic lantern slides projected on a wall",
+            "Mirrors reflecting candle flames",
+            "Moving canvases pulled on rollers",
+            "Painted on translucent linen, lit by shifting light"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0016-q2",
+          "prompt": "What did Daguerre do with his photographic process in the end?",
+          "choices": [
+            "Patented it in France and licensed studios",
+            "Kept it secret until his death",
+            "Sold it to France, which gave it away free",
+            "Sold it to the Royal Society in London"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0017",
+      "notification": {
+        "atSeconds": 1270,
+        "beforeEndSeconds": 418
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0017-q1",
+          "prompt": "Until the 1800s, whose edition of Euclid's Elements was the only one that survived?",
+          "choices": [
+            "Her father Theon's",
+            "Ptolemy's",
+            "Hypatia's own",
+            "Synesius's"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0017-q2",
+          "prompt": "Whose feud with Archbishop Cyril drew in Hypatia, who advised him?",
+          "choices": [
+            "Theophilus, Cyril's uncle",
+            "Orestes, the prefect of Alexandria",
+            "Peter the Lector",
+            "Ammonius, a monk"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0018",
+      "notification": {
+        "atSeconds": 1110,
+        "beforeEndSeconds": 145
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0018-q1",
+          "prompt": "After a lightning strike as a baby, how did Mary's family say she changed?",
+          "choices": [
+            "She lost her hearing",
+            "She became afraid of storms",
+            "She became lively and intelligent",
+            "She became quiet and shy"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0018-q2",
+          "prompt": "What did Cuvier first suspect about Mary's Plesiosaurus?",
+          "choices": [
+            "That she had faked it",
+            "That it was a known crocodile species",
+            "That it had been stolen from a museum",
+            "That it was far younger than she said"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0019",
+      "notification": {
+        "atSeconds": 1830,
+        "beforeEndSeconds": 234
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0019-q1",
+          "prompt": "How did young Mary Fairfax first come across algebra?",
+          "choices": [
+            "In her father's naval logbooks",
+            "In a ladies' magazine shown by a neighbor",
+            "In her uncle's Latin lessons",
+            "On a blackboard at boarding school"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0019-q2",
+          "prompt": "Mary's note on Uranus's odd position helped lead astronomers to which planet?",
+          "choices": [
+            "Pluto",
+            "Ceres",
+            "Vulcan",
+            "Neptune"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0020",
+      "notification": {
+        "atSeconds": 2220,
+        "beforeEndSeconds": 193
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0020-q1",
+          "prompt": "What did Eunice Newton Foote's patent for shoe soles aim to stop?",
+          "choices": [
+            "Slipping on wet floors",
+            "Wearing out at the heel",
+            "Squeaking boots and shoes",
+            "Leaking in the rain"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0020-q2",
+          "prompt": "In Foote's sunlight experiment, which gas heated up the most?",
+          "choices": [
+            "Hydrogen",
+            "Common air",
+            "Oxygen",
+            "Carbonic acid gas (carbon dioxide)"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0021",
+      "notification": {
+        "atSeconds": 2040,
+        "beforeEndSeconds": 255
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0021-q1",
+          "prompt": "What worried Annie's father about her stargazing in the attic?",
+          "choices": [
+            "Her candle might set the house on fire",
+            "She was losing sleep before school",
+            "The attic's rotting floor",
+            "The cost of her astronomy books"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0021-q2",
+          "prompt": "About how fast could Cannon classify stars by eye through a loupe?",
+          "choices": [
+            "About one star a minute",
+            "About three stars a minute",
+            "About one star an hour",
+            "About thirty stars a minute"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0022",
+      "notification": {
+        "atSeconds": 1440,
+        "beforeEndSeconds": 190
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0022-q1",
+          "prompt": "Which technique did Franklin master in Paris before taking on DNA at King's?",
+          "choices": [
+            "Gas chromatography",
+            "X-ray diffraction",
+            "Electron microscopy",
+            "Model building with cardboard"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0022-q2",
+          "prompt": "How did Watson and Crick's 1953 paper credit Franklin?",
+          "choices": [
+            "She was listed as a co-author",
+            "She was named in the title",
+            "It did not mention her at all",
+            "With a single line of acknowledgment"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0023",
+      "notification": {
+        "atSeconds": 1710,
+        "beforeEndSeconds": 206
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0023-q1",
+          "prompt": "How did Wu and a friend afford a cabin on the ship to the US?",
+          "choices": [
+            "Worked as ship's nurses",
+            "Sailed in a cargo hold",
+            "Shared a first-class cabin at second-class fare",
+            "Won passage in a scholarship"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0023-q2",
+          "prompt": "What did Wu's polarized cobalt-60 experiment show?",
+          "choices": [
+            "Beta particles favored a direction: parity failed",
+            "Beta particles spread evenly: parity held",
+            "Cobalt could not be cooled near absolute zero",
+            "Beta decay stopped under polarization"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0024",
+      "notification": {
+        "atSeconds": 1440,
+        "beforeEndSeconds": 214
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0024-q1",
+          "prompt": "Why did the plotters switch the boy's claimed identity to the Earl of Warwick?",
+          "choices": [
+            "Margaret of Burgundy demanded a younger claimant",
+            "Henry VII had publicly executed the Duke of York",
+            "The priest feared the boy's face was too well known",
+            "News said Warwick had been killed in the Tower"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0024-q2",
+          "prompt": "What did Henry VII do with Lambert Simnel after the Battle of Stoke?",
+          "choices": [
+            "Put him to work in the royal kitchen",
+            "Locked him in the Tower for life",
+            "Sent him to a monastery",
+            "Had him executed in public"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0025",
+      "notification": {
+        "atSeconds": 1170,
+        "beforeEndSeconds": 88
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0025-q1",
+          "prompt": "How did the first False Dmitri explain surviving Godunov's assassins?",
+          "choices": [
+            "A guard helped him flee to Poland",
+            "He was hidden in a monastery",
+            "Another boy was killed in his place",
+            "He recovered from the stabbing"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0025-q2",
+          "prompt": "What made the second False Dmitri's claim more believable?",
+          "choices": [
+            "Boris Godunov's son vouched for him",
+            "Marina, the first Dmitri's widow, named him husband",
+            "He carried the first Dmitri's royal seal",
+            "The Patriarch crowned him in Moscow"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0026",
+      "notification": {
+        "atSeconds": 870,
+        "beforeEndSeconds": 173
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0026-q1",
+          "prompt": "What picture on the pub wall made the mystery woman excited and hinted at a tropical home?",
+          "choices": [
+            "A coconut palm",
+            "A pineapple",
+            "A Chinese junk",
+            "A camel"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0026-q2",
+          "prompt": "What did Mary Wilcox do for a living after her princess act faded?",
+          "choices": [
+            "Ran a Bristol tea shop",
+            "Made turbans for tourists",
+            "Sold leeches to the Bristol infirmary",
+            "Told fortunes at fairs"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0027",
+      "notification": {
+        "atSeconds": 1680,
+        "beforeEndSeconds": 117
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0027-q1",
+          "prompt": "What did Cassie actually do inside Andrew Carnegie's mansion?",
+          "choices": [
+            "Asked the housekeeper for a reference about a maid",
+            "Had tea with Carnegie himself",
+            "Left a letter for him with a servant",
+            "Toured the library"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0027-q2",
+          "prompt": "What did Cassie promise the Oberlin bank president and cashier to draw them in?",
+          "choices": [
+            "A tenth of every loan",
+            "Shares in Carnegie's steel business",
+            "A house on Euclid Avenue",
+            "Ten thousand dollars a year each"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0028",
+      "notification": {
+        "atSeconds": 1740,
+        "beforeEndSeconds": 304
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0028-q1",
+          "prompt": "As Cambridge students, what did Horace Cole and Adrian Stephen pose as?",
+          "choices": [
+            "Visiting professors from Oxford",
+            "The Sultan of Zanzibar and his uncle",
+            "Delegates from the Ottoman court",
+            "Officers of the Royal Navy"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0028-q2",
+          "prompt": "In the 1910 Dreadnought hoax, who did Cole's group pretend to be?",
+          "choices": [
+            "Russian naval inspectors",
+            "A Japanese admiral's delegation",
+            "A Persian prince and his advisers",
+            "An Emperor of Abyssinia and his entourage"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0029",
+      "notification": {
+        "atSeconds": 1350,
+        "beforeEndSeconds": 182
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0029-q1",
+          "prompt": "How did Lustig convince the scrap dealer Poisson that he was a real official?",
+          "choices": [
+            "He showed forged letters signed by the mayor",
+            "He arrived with armed city guards",
+            "He let Poisson inspect the tower at night",
+            "He hinted that he expected a bribe"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0029-q2",
+          "prompt": "How did Lustig escape from the federal detention house in New York?",
+          "choices": [
+            "He bribed a guard to unlock his cell",
+            "He climbed down a rope of tied bed sheets",
+            "He hid in a laundry cart",
+            "He cut the bars with a smuggled saw"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0030",
+      "notification": {
+        "atSeconds": 1440,
+        "beforeEndSeconds": 98
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0030-q1",
+          "prompt": "Where did Demara find real people whose identities he could borrow?",
+          "choices": [
+            "Newspaper obituaries",
+            "College course catalogs",
+            "Hospital staff lists",
+            "Church registers"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0030-q2",
+          "prompt": "How was Demara's pose as a surgeon on the Cayuga exposed?",
+          "choices": [
+            "A sailor recognized him from Halifax",
+            "The captain checked his credentials",
+            "A patient died during surgery",
+            "The real doctor's mother read a press story about him"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0031",
+      "notification": {
+        "atSeconds": 1510,
+        "beforeEndSeconds": 501
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0031-q1",
+          "prompt": "Why was Behn likely chosen to approach William Scott in Antwerp?",
+          "choices": [
+            "He was her cousin",
+            "She had once spied on him",
+            "They had met and flirted in Surinam",
+            "He asked for her by name"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0031-q2",
+          "prompt": "Which theater company first staged Behn's work?",
+          "choices": [
+            "The Duke's Company",
+            "The King's Company",
+            "The Globe Players",
+            "The Lord Chamberlain's Men"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0032",
+      "notification": {
+        "atSeconds": 1200,
+        "beforeEndSeconds": 138
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0032-q1",
+          "prompt": "What did Armistead learn on his trips that reached Washington?",
+          "choices": [
+            "Cornwallis planned to attack New York",
+            "A French fleet had been captured",
+            "Benedict Arnold planned to surrender",
+            "Ten thousand British troops were headed to Yorktown"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0032-q2",
+          "prompt": "What did Virginia's royal governor, Lord Dunmore, promise in his proclamation?",
+          "choices": [
+            "Freedom for rebels' enslaved people who joined the British",
+            "Land for loyalists who armed their slaves",
+            "Pay for any man who spied on Patriots",
+            "Freedom for all enslaved people in Virginia"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0033",
+      "notification": {
+        "atSeconds": 1440,
+        "beforeEndSeconds": 366
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0033-q1",
+          "prompt": "What role did Sarah first enlist for with the Second Michigan Infantry?",
+          "choices": [
+            "Mail carrier",
+            "Field nurse",
+            "Drummer",
+            "Scout"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0033-q2",
+          "prompt": "According to most accounts, why was Franklin Thompson marked a deserter?",
+          "choices": [
+            "She refused orders at Second Manassas",
+            "She switched sides to join the Confederates",
+            "She left to seek malaria treatment outside the army",
+            "She left to rejoin her family in Canada"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0034",
+      "notification": {
+        "atSeconds": 1770,
+        "beforeEndSeconds": 130
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0034-q1",
+          "prompt": "What nickname did Duquesne earn in the Boer War for his stealth?",
+          "choices": [
+            "The Grey Fox of the Cape",
+            "The Black Panther of the Veld",
+            "The Ghost of Transvaal",
+            "The Silent Lion"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0034-q2",
+          "prompt": "How did Duquesne finally get off Bermuda after swimming to the main island?",
+          "choices": [
+            "He stowed away on a yacht bound for Baltimore",
+            "He bribed a fishing boat captain",
+            "He hid in a cargo crate on a mail steamer",
+            "He swam out to a passing whaler"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0035",
+      "notification": {
+        "atSeconds": 2100,
+        "beforeEndSeconds": 149
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0035-q1",
+          "prompt": "With Britain hunting him in 1916, what did Duquesne do to throw pursuers off?",
+          "choices": [
+            "Joined the American army",
+            "Fled to Canada by train",
+            "Had his own death reported in Bolivia",
+            "Gave himself up to Germany"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0035-q2",
+          "prompt": "How did Duquesne get Bellevue Hospital staff to lower their guard before he escaped?",
+          "choices": [
+            "He claimed to have a contagious fever",
+            "He bribed the night orderlies",
+            "He pretended to be unable to speak",
+            "He pretended to be paralyzed"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0036",
+      "notification": {
+        "atSeconds": 1530,
+        "beforeEndSeconds": 178
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0036-q1",
+          "prompt": "What did Ferdinand and Barbara discover they had most in common after marrying?",
+          "choices": [
+            "A love of music",
+            "A passion for hunting",
+            "An interest in science",
+            "A taste for travel"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0036-q2",
+          "prompt": "Why did Queen Barbara have a convent built in Madrid?",
+          "choices": [
+            "To fulfill a promise to her father",
+            "As a home if she were left a poor widow",
+            "To house the court musicians",
+            "To honor her patron saint"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0037",
+      "notification": {
+        "atSeconds": 2010,
+        "beforeEndSeconds": 301
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0037-q1",
+          "prompt": "Which medical practice did the young physician Struensee champion?",
+          "choices": [
+            "Bloodletting for every fever",
+            "Cold seawater baths for all patients",
+            "Inoculating people against smallpox",
+            "Locking the mentally ill away at home"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0037-q2",
+          "prompt": "Which first in Europe did Struensee enact in September 1770?",
+          "choices": [
+            "Free schooling for peasants",
+            "A ban on torture in courts",
+            "Public hospitals for the poor",
+            "Freedom of the press"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0038",
+      "notification": {
+        "atSeconds": 2010,
+        "beforeEndSeconds": 145
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0038-q1",
+          "prompt": "What reform did Gudden bring to the Werneck asylum that was new at the time?",
+          "choices": [
+            "Patients were put to work on farms",
+            "A strict no-restraint rule",
+            "Daily cold-water baths",
+            "Separate wards for each illness"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0038-q2",
+          "prompt": "What was troubling about the 1886 report Gudden signed declaring Ludwig II insane?",
+          "choices": [
+            "He never examined or spoke to the king",
+            "He wrote it years after the king's death",
+            "It was based on the king's own letters",
+            "It was signed by only one doctor"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0039",
+      "notification": {
+        "atSeconds": 1620,
+        "beforeEndSeconds": 322
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0039-q1",
+          "prompt": "Which disaster is usually credited with pushing Britain to tackle the longitude problem?",
+          "choices": [
+            "A Spanish fleet's defeat off Cádiz",
+            "A mutiny aboard a navy flagship",
+            "Admiral Shovell's fleet wrecked off Sicily",
+            "A merchant convoy lost in the Atlantic"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0039-q2",
+          "prompt": "Who stepped in so that Harrison finally received most of the remaining prize money?",
+          "choices": [
+            "Captain Cook",
+            "The Astronomer Royal",
+            "The Speaker of the House of Commons",
+            "King George III"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0040",
+      "notification": {
+        "atSeconds": 2460,
+        "beforeEndSeconds": 189
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0040-q1",
+          "prompt": "What did Stephenson fix at Killingworth's High Pit that had defeated the engineers?",
+          "choices": [
+            "A hoisting rope that kept snapping",
+            "An engine that could not pump out the flooded pit",
+            "A fire burning in the main shaft",
+            "Rails that kept sinking into the ground"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0040-q2",
+          "prompt": "How did Stephenson get the Liverpool and Manchester line across the bog of Chat Moss?",
+          "choices": [
+            "He floated the railway on the bog",
+            "He drained the bog with canals",
+            "He built the line on stone arches",
+            "He laid the track around the bog"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0041",
+      "notification": {
+        "atSeconds": 2310,
+        "beforeEndSeconds": 593
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0041-q1",
+          "prompt": "What accident first made Goodyear think heat could cure sticky rubber?",
+          "choices": [
+            "A shoe was left on a sunny windowsill",
+            "A vat of sulfur boiled over onto rubber",
+            "A rubber sample touched a hot stove and charred",
+            "A batch froze overnight and stayed flexible"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0041-q2",
+          "prompt": "In Britain, what did Goodyear turn down that he later regretted?",
+          "choices": [
+            "A job in Charles Macintosh's factory",
+            "Half of Hancock's British patent",
+            "A medal from the Great Exhibition",
+            "A payment for his acid gas process"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0042",
+      "notification": {
+        "atSeconds": 1800,
+        "beforeEndSeconds": 202
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0042-q1",
+          "prompt": "When Armstrong tried to return his radio engineers' medal after losing in court, what happened?",
+          "choices": [
+            "The group accepted it quietly",
+            "The group asked him to apologize first",
+            "The group sent it on to De Forest",
+            "The group refused it with a standing ovation"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0042-q2",
+          "prompt": "What did Armstrong tell the FCC when it refused a permit for his FM station?",
+          "choices": [
+            "He would take FM to another country",
+            "He would sell the design to RCA",
+            "He would broadcast on AM instead",
+            "He would sue the networks"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0043",
+      "notification": {
+        "atSeconds": 1800,
+        "beforeEndSeconds": 307
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0043-q1",
+          "prompt": "According to the legend, what gave Farnsworth the idea of scanning an image line by line?",
+          "choices": [
+            "Threads on his mother's loom",
+            "Pages of a flip book",
+            "Parallel rows plowed on the family farm",
+            "Stripes on a barn door"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0043-q2",
+          "prompt": "What helped Farnsworth prove he had the idea before RCA's Zworykin?",
+          "choices": [
+            "A letter from his father",
+            "A model he built in college",
+            "A signed note from Marconi",
+            "His old teacher's saved sketch and testimony"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0044",
+      "notification": {
+        "atSeconds": 1620,
+        "beforeEndSeconds": 218
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0044-q1",
+          "prompt": "Thanks to his uncle, what job did Copernicus hold for the rest of his life?",
+          "choices": [
+            "Court physician to the king of Poland",
+            "Canon at the Frombork cathedral chapter",
+            "Professor of astronomy at Krakow",
+            "Bishop of Warmia"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0044-q2",
+          "prompt": "What did Osiander do while overseeing the printing of Copernicus's book?",
+          "choices": [
+            "Cut the book's mathematics to shorten it",
+            "Removed the dedication to the pope",
+            "Added a preface calling the ideas mere hypotheses",
+            "Translated the book into German"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0045",
+      "notification": {
+        "atSeconds": 1350,
+        "beforeEndSeconds": 92
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0045-q1",
+          "prompt": "What argument led to the duel in which Tycho lost part of his nose?",
+          "choices": [
+            "A card game",
+            "A debt owed to a friend",
+            "A woman they both admired",
+            "A point of mathematics"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0045-q2",
+          "prompt": "In Tycho's own model of the heavens, what moved around what?",
+          "choices": [
+            "The Sun circled Earth, the other planets circled the Sun",
+            "All planets circled the Sun, and Earth stood still",
+            "Earth and the Sun circled a point between them",
+            "The stars circled the Sun, the planets circled Earth"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0046",
+      "notification": {
+        "atSeconds": 2400,
+        "beforeEndSeconds": 257
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0046-q1",
+          "prompt": "What happened in Geneva when Boyle was thirteen that shaped the rest of his life?",
+          "choices": [
+            "A fever nearly killed him",
+            "A fire destroyed his lodgings",
+            "A night thunderstorm made him vow to live devoutly",
+            "A tutor introduced him to chemistry"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0046-q2",
+          "prompt": "How did Boyle present the ideas in The Skeptical Chemist?",
+          "choices": [
+            "As a series of letters to the Royal Society",
+            "As a conversation among five characters in a garden",
+            "As a diary of his experiments",
+            "As a set of rules for alchemists"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0047",
+      "notification": {
+        "atSeconds": 1740,
+        "beforeEndSeconds": 508
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0047-q1",
+          "prompt": "Why did Newton wait about thirty years to publish his book Optics?",
+          "choices": [
+            "He waited for his harshest critics to die",
+            "The Royal Society had banned it",
+            "His notes were lost in a fire",
+            "He could not afford the printing"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0047-q2",
+          "prompt": "What did Newton make his mission as head of the Royal Mint?",
+          "choices": [
+            "Replacing silver coins with paper money",
+            "Ending coin clipping by banning silver",
+            "Moving the Mint out of London",
+            "Tracking down and prosecuting counterfeiters"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0048",
+      "notification": {
+        "atSeconds": 1500,
+        "beforeEndSeconds": 33
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0048-q1",
+          "prompt": "Why did sixteen-year-old Françoise d'Aubigné agree to marry the writer Paul Scarron?",
+          "choices": [
+            "Her father arranged it from prison",
+            "She preferred it to being sent to a convent",
+            "The king had ordered the match",
+            "She had long admired his poetry"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0048-q2",
+          "prompt": "What did Madame de Maintenon found with the king's support?",
+          "choices": [
+            "A convent for Huguenot widows",
+            "A hospital for wounded soldiers",
+            "A school for impoverished noble girls",
+            "A theater academy for young actors"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0049",
+      "notification": {
+        "atSeconds": 1830,
+        "beforeEndSeconds": 240
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0049-q1",
+          "prompt": "What did Louis XV wear to the masked ball where he met the future Madame de Pompadour?",
+          "choices": [
+            "A yew tree costume",
+            "A Roman emperor's toga",
+            "A hunter's green coat",
+            "A golden sun mask"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0049-q2",
+          "prompt": "How did Pompadour answer gossip that she and the king were no longer lovers?",
+          "choices": [
+            "She retired to her country estate",
+            "She threw a great ball at Versailles",
+            "She had a rival sent from court",
+            "She commissioned a statue of herself as Friendship"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0050",
+      "notification": {
+        "atSeconds": 930,
+        "beforeEndSeconds": 176
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0050-q1",
+          "prompt": "When Karim said his work was too menial and wanted to go home, how did Victoria respond?",
+          "choices": [
+            "She gave him a knighthood",
+            "She made him her Munshi, clerk and teacher",
+            "She raised his pay and gave him a holiday",
+            "She sent him back to Agra with a gift"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0050-q2",
+          "prompt": "What did Edward VII do after Victoria's funeral?",
+          "choices": [
+            "Gave Karim a pension and a title",
+            "Made Karim tutor to the royal children",
+            "Fired Karim and ordered records of the friendship destroyed",
+            "Sent Karim to India as an official envoy"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0051",
+      "notification": {
+        "atSeconds": 1350,
+        "beforeEndSeconds": 249
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0051-q1",
+          "prompt": "Who taught Hildegard Latin and music, and later became a walled-in anchoress?",
+          "choices": [
+            "Marjorie Kempe",
+            "Volmar",
+            "Saint Disibod",
+            "Jutta von Sponheim"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0051-q2",
+          "prompt": "What title did Pope Benedict XVI give Hildegard, besides naming her a saint?",
+          "choices": [
+            "Doctor of the Universal Church",
+            "Patron of musicians",
+            "Mother of the German church",
+            "Abbess of all Germany"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0052",
+      "notification": {
+        "atSeconds": 1650,
+        "beforeEndSeconds": 244
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0052-q1",
+          "prompt": "Why did Maria Anna stop touring with her brother?",
+          "choices": [
+            "She turned eighteen and a performer was no longer seemly",
+            "She fell ill on the road",
+            "Wolfgang preferred to play alone",
+            "Their mother needed help at home"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0052-q2",
+          "prompt": "Who raised Maria Anna's first son for his first two years?",
+          "choices": [
+            "His uncle Wolfgang",
+            "A convent school in Salzburg",
+            "His grandfather Leopold Mozart",
+            "His father's older children"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0053",
+      "notification": {
+        "atSeconds": 1520,
+        "beforeEndSeconds": 502
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0053-q1",
+          "prompt": "Who coined the word Lisztomania?",
+          "choices": [
+            "Hans Christian Andersen",
+            "Heinrich Heine",
+            "Frédéric Chopin",
+            "Robert Schumann"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0053-q2",
+          "prompt": "What did Liszt change about how an orchestra was conducted?",
+          "choices": [
+            "He conducted from the piano bench",
+            "He replaced the baton with a metronome",
+            "He had the players perform from memory",
+            "He added gestures and expression to shape the sound"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0054",
+      "notification": {
+        "atSeconds": 2250,
+        "beforeEndSeconds": 238
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0054-q1",
+          "prompt": "Why was a 1891 show by Joplin's minstrel troupe so controversial?",
+          "choices": [
+            "It raised money for a Confederate memorial",
+            "The troupe refused to perform for a mixed audience",
+            "It was held in a church",
+            "The troupe was never paid"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0054-q2",
+          "prompt": "What notice did Joplin print on the sheet music for his 1905 piece Leola?",
+          "choices": [
+            "That it must be played from memory",
+            "That it was dedicated to John Stark",
+            "That it must never be played fast",
+            "That it could be played at any tempo"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0055",
+      "notification": {
+        "atSeconds": 1890,
+        "beforeEndSeconds": 186
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0055-q1",
+          "prompt": "What was unusual about Lavinia's marriage to Gian Paolo Zappi?",
+          "choices": [
+            "They agreed she would never paint again",
+            "He sold her paintings under his own name",
+            "Her father moved far away after the wedding",
+            "He managed her business and raised their children"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0055-q2",
+          "prompt": "According to the episode, whom do conservators now think the Queen of Sheba painting shows?",
+          "choices": [
+            "The Duke and Duchess of Mantua",
+            "The Duke and Duchess of Ferrara",
+            "King Philip II of Spain and his queen",
+            "The Duke and Duchess of Tuscany"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0056",
+      "notification": {
+        "atSeconds": 1110,
+        "beforeEndSeconds": 366
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0056-q1",
+          "prompt": "Why did the Carmelites reject Caravaggio's painting of the death of the Virgin?",
+          "choices": [
+            "It showed her in the wrong colors",
+            "It was painted too slowly",
+            "It looked like an ordinary woman who had really died",
+            "It left out the apostles"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0056-q2",
+          "prompt": "According to the episode, what probably started the deadly fight on the Rome ball court?",
+          "choices": [
+            "A gambling debt",
+            "A stolen commission",
+            "An insult from a rival painter",
+            "A disputed tennis score"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0057",
+      "notification": {
+        "atSeconds": 1770,
+        "beforeEndSeconds": 283
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0057-q1",
+          "prompt": "What did Marie Antoinette and Vigée Le Brun do together while the painter worked?",
+          "choices": [
+            "Play cards",
+            "Sing",
+            "Read poetry aloud",
+            "Walk the palace gardens"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0057-q2",
+          "prompt": "Why did Vigée Le Brun's portrait of Marie Antoinette and her children survive the revolution?",
+          "choices": [
+            "It had been moved to a convent",
+            "Revolutionaries admired the painter",
+            "It was hidden in a cellar",
+            "The grieving queen had it taken down"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0058",
+      "notification": {
+        "atSeconds": 1470,
+        "beforeEndSeconds": 383
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0058-q1",
+          "prompt": "What skilled trade did the uncle who adopted Hokusai practice?",
+          "choices": [
+            "Sword making",
+            "Paper making",
+            "Mirror polishing",
+            "Block carving"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0058-q2",
+          "prompt": "What new import inspired the color of Hokusai's Thirty-six Views of Mount Fuji?",
+          "choices": [
+            "Prussian blue ink",
+            "Dutch oil paint",
+            "Chinese red lacquer",
+            "European gold leaf"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0059",
+      "notification": {
+        "atSeconds": 1560,
+        "beforeEndSeconds": 253
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0059-q1",
+          "prompt": "Which language did Isabella grow up speaking, which caused trouble in her second household?",
+          "choices": [
+            "English",
+            "Dutch",
+            "German",
+            "French"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0059-q2",
+          "prompt": "Why did Isabella walk away from John Dumont's farm?",
+          "choices": [
+            "He planned to sell her to Alabama",
+            "He would not let her go to church",
+            "He moved the family out of New York",
+            "He broke his promise to free her a year early"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0060",
+      "notification": {
+        "atSeconds": 2070,
+        "beforeEndSeconds": 209
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0060-q1",
+          "prompt": "What was the Northampton community Sojourner Truth joined centered on?",
+          "choices": [
+            "A printing press for abolitionist papers",
+            "A silk mill run by its members",
+            "A cooperative farm on a former plantation",
+            "A school for freed children"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0060-q2",
+          "prompt": "What is notable about the earliest written account of her 1851 Akron speech?",
+          "choices": [
+            "It lacks the repeated \"Ain't I a woman?\" line",
+            "It was dictated by Truth to Olive Gilbert",
+            "It was published only after her death",
+            "It was written in very thick dialect"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0061",
+      "notification": {
+        "atSeconds": 1890,
+        "beforeEndSeconds": 308
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0061-q1",
+          "prompt": "After Hugh Auld stopped his reading lessons, how did young Douglas keep learning words?",
+          "choices": [
+            "He copied pages from a church Bible",
+            "He paid a free tutor from his wages",
+            "He traded bread to white children for lessons",
+            "He listened outside a schoolhouse window"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0061-q2",
+          "prompt": "Why was Douglas willing to accept the Fifteenth Amendment without women's suffrage?",
+          "choices": [
+            "Black Americans' need for the vote was more urgent",
+            "He thought women should not vote",
+            "Susan B. Anthony had asked him to",
+            "He expected a second amendment right away"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0062",
+      "notification": {
+        "atSeconds": 1500,
+        "beforeEndSeconds": 394
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0062-q1",
+          "prompt": "What did Tubman pay a lawyer five dollars to look into in 1845?",
+          "choices": [
+            "Whether her husband could buy her freedom",
+            "Whether her mother's enslavement was legal",
+            "Where her sold sisters had been taken",
+            "Whether she could inherit land in Maryland"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0062-q2",
+          "prompt": "On her last Maryland trip, what did Tubman's group use songs for?",
+          "choices": [
+            "Passing on coded maps",
+            "Praying while they hid",
+            "Keeping the group's spirits up",
+            "Signaling when it was safe to approach"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0063",
+      "notification": {
+        "atSeconds": 1470,
+        "beforeEndSeconds": 476
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0063-q1",
+          "prompt": "Who made up the spy network Tubman ran in the Sea Islands?",
+          "choices": [
+            "Soldiers from the Massachusetts 54th",
+            "Local Quaker families",
+            "Freed people who knew boats and water",
+            "Union officers' wives"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0063-q2",
+          "prompt": "Why did Tubman struggle to win back pay and a pension for her war service?",
+          "choices": [
+            "She had never been enlisted, and women could not enlist",
+            "Officials doubted her spy reports",
+            "She had refused army rations",
+            "Her service records were lost"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0064",
+      "notification": {
+        "atSeconds": 1830,
+        "beforeEndSeconds": 251
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0064-q1",
+          "prompt": "How did Anthony Burns get from Richmond to Boston?",
+          "choices": [
+            "On foot, guided by church members",
+            "Hidden aboard a ship with a sympathetic crew",
+            "By train with forged papers",
+            "By steamboat, disguised as a servant"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0064-q2",
+          "prompt": "What led Charles Suttle to Burns in Boston?",
+          "choices": [
+            "A newspaper notice",
+            "A report from a sailor",
+            "A tip from Burns's church",
+            "A letter Burns wrote to his brother"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0065",
+      "notification": {
+        "atSeconds": 2430,
+        "beforeEndSeconds": 183
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0065-q1",
+          "prompt": "What did Burns's lawyers hope a writ of personal replevin would get him?",
+          "choices": [
+            "A hearing in Virginia",
+            "A pardon from the president",
+            "A jury trial",
+            "A ruling from the Supreme Court"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0065-q2",
+          "prompt": "How did Burns finally gain his freedom in 1855?",
+          "choices": [
+            "Boston supporters raised money and bought him",
+            "He escaped from North Carolina",
+            "A court overturned the rendition",
+            "Virginia released him after Suttle's death"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0066",
+      "notification": {
+        "atSeconds": 1380,
+        "beforeEndSeconds": 253
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0066-q1",
+          "prompt": "Why did Robert Smalls's mother take him to the auction site and the whipping post?",
+          "choices": [
+            "To punish him for breaking curfew",
+            "To show him the reality of slavery",
+            "To prepare him for field work",
+            "To teach him to stay out of trouble"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0066-q2",
+          "prompt": "How did Smalls make the Planter look normal to the Confederate sentries?",
+          "choices": [
+            "He carried forged orders from a general",
+            "He painted over the ship's name",
+            "He joined a Confederate convoy",
+            "He wore the captain's jacket and straw hat"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0067",
+      "notification": {
+        "atSeconds": 1560,
+        "beforeEndSeconds": 222
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0067-q1",
+          "prompt": "Why could Robert Smalls not join the Union Navy as a sailor?",
+          "choices": [
+            "Black sailors were not allowed",
+            "He was too old to enlist",
+            "He could not read, and the Navy required it",
+            "He was needed as a civilian pilot"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0067-q2",
+          "prompt": "According to the episode, what was the 1877 bribery case against Smalls meant to do?",
+          "choices": [
+            "Keep him out of office",
+            "Punish him for the Planter escape",
+            "Pay back the McKee family",
+            "Close his railroad company"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0068",
+      "notification": {
+        "atSeconds": 1470,
+        "beforeEndSeconds": 219
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0068-q1",
+          "prompt": "What was Dippel's oil, his supposed universal medicine, made from?",
+          "choices": [
+            "Crushed gemstones",
+            "Distilled animal blood and bones",
+            "Boiled herbs and honey",
+            "Mercury and sulfur"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0068-q2",
+          "prompt": "Why was Dippel let out of a Danish island prison in 1726?",
+          "choices": [
+            "His sentence was served in full",
+            "A court found him innocent",
+            "He agreed to hand over his formula",
+            "The queen wanted him as her physician"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0069",
+      "notification": {
+        "atSeconds": 1770,
+        "beforeEndSeconds": 225
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0069-q1",
+          "prompt": "Why did Kellogg drop the advice to chew every bite thirty-two times?",
+          "choices": [
+            "It took the guests too long to eat",
+            "It wore down their teeth",
+            "It ground the food's fiber into uselessness",
+            "His brother objected to it"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0069-q2",
+          "prompt": "According to the episode, how did W. K. Kellogg's first wheat flakes come about?",
+          "choices": [
+            "A wheat paste dried out overnight and he rolled it",
+            "He copied a shredding machine from Colorado",
+            "He ground up leftover oatmeal biscuits",
+            "He added sugar to a batch of corn mush"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0070",
+      "notification": {
+        "atSeconds": 1890,
+        "beforeEndSeconds": 238
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0070-q1",
+          "prompt": "What kind of books first made Neil money and a respected name?",
+          "choices": [
+            "Books of out-of-copyright poetry",
+            "Textbooks on banking and bookkeeping",
+            "Travel guides to the American West",
+            "Handbooks on stage magic"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0070-q2",
+          "prompt": "How did the Force of Life Company come to the attention of investigators?",
+          "choices": [
+            "A customer died after taking it",
+            "A reporter went undercover",
+            "A rival company complained",
+            "An ad reached President Roosevelt"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0071",
+      "notification": {
+        "atSeconds": 2310,
+        "beforeEndSeconds": 172
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0071-q1",
+          "prompt": "What happened to the blood samples Force of Life asked its patients to send?",
+          "choices": [
+            "They went to a lab in Philadelphia",
+            "They were mailed on to Dr. Hadley",
+            "They were thrown away unanalyzed",
+            "They were used to make the tonics"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0071-q2",
+          "prompt": "Who was the Countess de Kergemo, who promoted Neil's Tokalon products?",
+          "choices": [
+            "A character invented for the ads",
+            "A French noblewoman who invested",
+            "A famous actress he hired",
+            "His first wife in disguise"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0072",
+      "notification": {
+        "atSeconds": 1710,
+        "beforeEndSeconds": 322
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0072-q1",
+          "prompt": "Why did the Montgolfiers put a sheep in their 1783 balloon test?",
+          "choices": [
+            "The king wanted it as a gift",
+            "It was thought close enough to a human to test safety",
+            "It was calm enough not to panic in flight",
+            "It was the lightest animal available"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0072-q2",
+          "prompt": "Who made the first untethered human balloon flight, in a Montgolfier balloon?",
+          "choices": [
+            "The two Montgolfier brothers",
+            "Two condemned prisoners",
+            "Benjamin Franklin and a soldier",
+            "A chemist and a nobleman"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0073",
+      "notification": {
+        "atSeconds": 1560,
+        "beforeEndSeconds": 236
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0073-q1",
+          "prompt": "Why did Lilian Bland name her aircraft the Mayfly?",
+          "choices": [
+            "After an insect that lives for a day",
+            "After a river near her home",
+            "As a wry reply to people who doubted it",
+            "After her late uncle's boat"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0073-q2",
+          "prompt": "What did Bland get in exchange for giving up flying?",
+          "choices": [
+            "A new car",
+            "A farm in Canada",
+            "A seat on a Blériot flight",
+            "A more powerful engine"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0074",
+      "notification": {
+        "atSeconds": 2520,
+        "beforeEndSeconds": 183
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0074-q1",
+          "prompt": "What career did Harriet Quimby want when she was a young woman in San Francisco?",
+          "choices": [
+            "Teaching",
+            "Acting",
+            "Photography",
+            "Racing cars"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0074-q2",
+          "prompt": "Why did Quimby's English Channel flight get so little press attention?",
+          "choices": [
+            "The newspaper had lost its exclusive",
+            "She landed far from where she planned",
+            "A war had just broken out",
+            "The Titanic had sunk the night before"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0075",
+      "notification": {
+        "atSeconds": 1590,
+        "beforeEndSeconds": 301
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0075-q1",
+          "prompt": "Why did young Eugene Bullard set out to reach England?",
+          "choices": [
+            "He wanted to join a boxing gym there",
+            "A relative had sailed there before him",
+            "Travelers said the racism he knew did not exist there",
+            "A circus had offered him a job"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0075-q2",
+          "prompt": "Who wrote a letter with false claims that kept Bullard out of the American military?",
+          "choices": [
+            "Ambassador William Sharp",
+            "A commanding officer in his regiment",
+            "The owner of his father's warehouse",
+            "Dr. Edmund Gros of the Lafayette Escadrille"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0076",
+      "notification": {
+        "atSeconds": 1500,
+        "beforeEndSeconds": 69
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0076-q1",
+          "prompt": "Who urged Bessie Coleman to learn to fly in France and helped pay for it?",
+          "choices": [
+            "A barbershop customer who edited the Chicago Defender",
+            "Her brother John, home from the war",
+            "A French flight instructor",
+            "The head of a tire company in Oakland"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0076-q2",
+          "prompt": "What did Coleman insist on before flying at her Waxahachie show?",
+          "choices": [
+            "A larger payment",
+            "One entrance for Black and white spectators",
+            "A new plane for the show",
+            "Free tickets for her family"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0077",
+      "notification": {
+        "atSeconds": 1950,
+        "beforeEndSeconds": 73
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0077-q1",
+          "prompt": "Who took Beryl Markham on her first flight?",
+          "choices": [
+            "Tom Campbell Black",
+            "John Carberry",
+            "Denys Finch Hatton",
+            "Jim Mollison"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0077-q2",
+          "prompt": "Where did Markham's 1936 Atlantic flight end?",
+          "choices": [
+            "In a bog in Nova Scotia",
+            "In a field outside New York City",
+            "On an airstrip in Newfoundland",
+            "In the sea off Maine"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0078",
+      "notification": {
+        "atSeconds": 1350,
+        "beforeEndSeconds": 425
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0078-q1",
+          "prompt": "According to the episode, why did German troops call these pilots witches?",
+          "choices": [
+            "They flew only on moonless nights",
+            "Air rushing over their wings sounded like a witch flying",
+            "They painted their planes black",
+            "Their flares looked like witchfire"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0078-q2",
+          "prompt": "What new German tactic hit the Night Witches hard in July 1943?",
+          "choices": [
+            "Searchlights that blinded the pilots",
+            "Rockets fired from the ground",
+            "Jamming their navigation",
+            "Tracer fire and fighters that set the canvas planes ablaze"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0079",
+      "notification": {
+        "atSeconds": 1020,
+        "beforeEndSeconds": 84
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0079-q1",
+          "prompt": "How did Myra Maybelle help her brother Bud during the Civil War?",
+          "choices": [
+            "She flirted with Union soldiers to learn their plans",
+            "She hid him in the family hotel",
+            "She forged passes for him to cross into Kansas",
+            "She rode with his band as a scout"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0079-q2",
+          "prompt": "Who killed her husband Jim Reid in 1874?",
+          "choices": [
+            "A Union major from the war",
+            "A Cherokee whiskey dealer",
+            "A lawman posing as a friend",
+            "His own brother"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0080",
+      "notification": {
+        "atSeconds": 900,
+        "beforeEndSeconds": 35
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0080-q1",
+          "prompt": "Who first got young Billy into trouble by giving him stolen clothes?",
+          "choices": [
+            "Pat Garrett",
+            "John Tunstall",
+            "Jesse Evans",
+            "Sombrero Jack"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0080-q2",
+          "prompt": "Why did Billy write letters to the new governor, Lew Wallace?",
+          "choices": [
+            "To complain about Sheriff Brady",
+            "To offer to surrender and testify in return for amnesty",
+            "To ask for a job with the Regulators",
+            "To warn him about Dolan's gang"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0081",
+      "notification": {
+        "atSeconds": 1980,
+        "beforeEndSeconds": 252
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0081-q1",
+          "prompt": "At sixteen, how did Ida B. Wells keep her younger siblings together after her parents died?",
+          "choices": [
+            "She let the Masons place them with other families",
+            "She moved them all to Memphis to live with an aunt",
+            "She took a teaching job to support them",
+            "She sold the family's carpentry shop"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0081-q2",
+          "prompt": "Why did Wells Barnett publicly rebut Jane Addams's 1901 essay on lynching?",
+          "choices": [
+            "It gave lynch mobs the benefit of the doubt",
+            "It denied that lynchings took place",
+            "It praised Booker T. Washington's approach",
+            "It blamed Black newspapers for the violence"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0082",
+      "notification": {
+        "atSeconds": 1860,
+        "beforeEndSeconds": 176
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0082-q1",
+          "prompt": "Why did Frieda Belinfante tell her orchestra it had never existed after the Germans arrived?",
+          "choices": [
+            "The players refused to perform for the occupiers",
+            "It would have forced the Jewish players to be registered",
+            "The concert hall had been requisitioned",
+            "She was fleeing to Switzerland"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0082-q2",
+          "prompt": "How did Frieda get money for the resistance from the head of the Heineken family?",
+          "choices": [
+            "He bought her cello",
+            "He lent her a printing press",
+            "He hid her in a brewery",
+            "He paid her to conduct a concert"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0083",
+      "notification": {
+        "atSeconds": 1260,
+        "beforeEndSeconds": 227
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0083-q1",
+          "prompt": "What happened when Rosa Parks went to her first NAACP meeting in Montgomery?",
+          "choices": [
+            "She was turned away at the door",
+            "She gave the main speech",
+            "She was chosen to lead a bus protest",
+            "She was elected secretary"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0083-q2",
+          "prompt": "Why was Claudette Colvin not used as the NAACP's test case against bus segregation?",
+          "choices": [
+            "She refused to testify",
+            "She was too young to sue",
+            "She was an unmarried teen who turned out to be pregnant",
+            "She had already moved away from Montgomery"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0084",
+      "notification": {
+        "atSeconds": 2100,
+        "beforeEndSeconds": 227
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0084-q1",
+          "prompt": "What made Anne Lister the heir to Shibden Hall in 1813?",
+          "choices": [
+            "Her uncle wrote her into his will",
+            "Her last surviving brother drowned",
+            "Her father sold her the estate",
+            "Her aunt gave up the claim"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0084-q2",
+          "prompt": "What did John Lister do after he cracked the code in Anne's diaries?",
+          "choices": [
+            "Sold them to a London museum",
+            "Published them in the Halifax Guardian",
+            "Passed them to a historian at once",
+            "Locked them away instead of burning them"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0085",
+      "notification": {
+        "atSeconds": 1140,
+        "beforeEndSeconds": 155
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0085-q1",
+          "prompt": "How did Cixi and Prince Gong remove the eight regent ministers the dying emperor had appointed?",
+          "choices": [
+            "They accused them of failing in the Second Opium War",
+            "They had the army march on the summer resort",
+            "They exposed a plot to poison the young emperor",
+            "They bribed the ministers to resign"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0085-q2",
+          "prompt": "What did a 2008 study of Emperor Guangxu's remains find?",
+          "choices": [
+            "He died of smallpox",
+            "He had died of a lung illness",
+            "He had been poisoned with a huge dose of arsenic",
+            "He had been dead for days before it was announced"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0086",
+      "notification": {
+        "atSeconds": 1950,
+        "beforeEndSeconds": 237
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0086-q1",
+          "prompt": "How did Henry Every become captain of the ship that became the Fancy?",
+          "choices": [
+            "The owner promoted him",
+            "He bought the ship at La Coruña",
+            "He won a vote after a king's commission ended",
+            "He led a mutiny over unpaid wages"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0086-q2",
+          "prompt": "What was the result of the first Old Bailey trial of Every's captured crew?",
+          "choices": [
+            "The jury acquitted all of them, to the court's surprise",
+            "All of them were hanged within a week",
+            "They were pardoned by the king",
+            "The case was moved to India"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0087",
+      "notification": {
+        "atSeconds": 2400,
+        "beforeEndSeconds": 211
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0087-q1",
+          "prompt": "How did young Louise Michel turn down the first suitor who asked her grandparents for her hand?",
+          "choices": [
+            "She hid in the chateau tower",
+            "She asked her teacher to refuse for her",
+            "She recited a Molière speech, then mocked his glass eye",
+            "She left home for Paris"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0087-q2",
+          "prompt": "In exile on New Caledonia, whose cause did Louise Michel take up?",
+          "choices": [
+            "The French colonists' soldiers",
+            "The island's Kanak people",
+            "The convict guards' families",
+            "The missionaries' schools"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0088",
+      "notification": {
+        "atSeconds": 1380,
+        "beforeEndSeconds": 235
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0088-q1",
+          "prompt": "What did a suitor risk if he lost a wrestling match to Khutulun?",
+          "choices": [
+            "His place in her father's army",
+            "A fine paid in silver",
+            "A year of service to her",
+            "His horses"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0088-q2",
+          "prompt": "When her dying father wanted to name her khan, what did Khutulun do?",
+          "choices": [
+            "She accepted and rode against Kublai Khan",
+            "She backed one of her brothers and kept her military role",
+            "She left Mongolia to marry her Persian cousin",
+            "She divided the army between her brothers"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0089",
+      "notification": {
+        "atSeconds": 2220,
+        "beforeEndSeconds": 194
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0089-q1",
+          "prompt": "According to the episode, which animal was the likely source of the first plague cases in Manchuria?",
+          "choices": [
+            "Rats carried on trains",
+            "Siberian tigers",
+            "The tarbagan marmot hunted for fur",
+            "Camels on the trade routes"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0089-q2",
+          "prompt": "Why did Wu Lien-teh arrange a mass cremation of plague victims in Harbin?",
+          "choices": [
+            "Thousands of bodies lay unburied on frozen ground",
+            "The cemeteries had been taken by Russian troops",
+            "Local custom required burning plague victims",
+            "He wanted to study the ashes"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0090",
+      "notification": {
+        "atSeconds": 2340,
+        "beforeEndSeconds": 241
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0090-q1",
+          "prompt": "Why did many masks worn during the 1918 pandemic give poor protection?",
+          "choices": [
+            "They were made of heavy wool",
+            "They were reused without boiling",
+            "They were only worn indoors",
+            "Their gauze or cheesecloth had an open weave"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0090-q2",
+          "prompt": "What happened in Philadelphia within three days of the September 1918 Liberty Loan parade?",
+          "choices": [
+            "The mayor closed the city's ports",
+            "Every hospital bed was full",
+            "Soldiers were ordered to quarantine",
+            "Schools were turned into hospitals"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0091",
+      "notification": {
+        "atSeconds": 1920,
+        "beforeEndSeconds": 281
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0091-q1",
+          "prompt": "The vaccines used in 1918 could not stop influenza itself. What might they have prevented?",
+          "choices": [
+            "Smallpox",
+            "Tuberculosis",
+            "Secondary bacterial pneumonia",
+            "Measles"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0091-q2",
+          "prompt": "What did American Samoa require that kept the 1918 flu out until it had mutated into a milder form?",
+          "choices": [
+            "A five-day quarantine for all ships",
+            "A ban on travel from Western Samoa",
+            "Masks for every islander",
+            "A vaccine for sailors"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0092",
+      "notification": {
+        "atSeconds": 2550,
+        "beforeEndSeconds": 184
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0092-q1",
+          "prompt": "Why was smallpox easier to wipe out than a disease like yellow fever?",
+          "choices": [
+            "It spread only through mosquito bites",
+            "It never killed infants or small children",
+            "It infected only humans, so no animals harbored it",
+            "It could be cured with a single antibiotic dose"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0092-q2",
+          "prompt": "What was the \"ring method\" that finished off smallpox in South Asia?",
+          "choices": [
+            "Isolate each case, then vaccinate contacts and neighbors",
+            "Vaccinate every schoolchild before anyone else",
+            "Seal each country's borders until cases stopped",
+            "Vaccinate everyone in a city on the same day"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0093",
+      "notification": {
+        "atSeconds": 1410,
+        "beforeEndSeconds": 210
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0093-q1",
+          "prompt": "How did Djoser's tomb come to take the shape of a pyramid?",
+          "choices": [
+            "Builders copied a Mesopotamian temple plan",
+            "Imhotep stacked smaller mastabas on top of the first one",
+            "Workers piled sand over a stone chamber",
+            "The king ordered the walls to slope to the sky"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0093-q2",
+          "prompt": "How did engineers try to support the crumbling Step Pyramid from inside during restoration?",
+          "choices": [
+            "By filling the tunnels with sand",
+            "By wrapping it in steel cables",
+            "By building wooden scaffolds in the chambers",
+            "With a massive balloon"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0094",
+      "notification": {
+        "atSeconds": 1680,
+        "beforeEndSeconds": 253
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0094-q1",
+          "prompt": "What first told the founders that 97 Orchard Street was a time capsule?",
+          "choices": [
+            "The toilet was still in the hallway",
+            "Old German signs hung in the windows",
+            "A saloon sat intact in the basement",
+            "Original furniture filled the upper floors"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0094-q2",
+          "prompt": "Why did the landlord empty 97 Orchard Street of residents in the 1930s?",
+          "choices": [
+            "The city condemned the building as unsafe",
+            "A fire had destroyed the upper floors",
+            "He refused to pay to make the wooden stairs fireproof",
+            "He sold the building to a factory"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0095",
+      "notification": {
+        "atSeconds": 1500,
+        "beforeEndSeconds": 197
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0095-q1",
+          "prompt": "What did women in the neighborhood do when wholesalers raised the price of kosher meat in 1902?",
+          "choices": [
+            "Opened their own butcher shops",
+            "Organized a boycott of buying meat",
+            "Petitioned the landlords for lower rent",
+            "Bought meat from uptown markets instead"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0095-q2",
+          "prompt": "Why is the museum researching 103 Orchard Street?",
+          "choices": [
+            "It has better records than 97 Orchard",
+            "The city plans to demolish it",
+            "It was the first tenement in the neighborhood",
+            "Families lived there after 1935"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0096",
+      "notification": {
+        "atSeconds": 2100,
+        "beforeEndSeconds": 178
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0096-q1",
+          "prompt": "What was Davy trying to prove when he began experimenting with nitrous oxide?",
+          "choices": [
+            "That Samuel Mitchell was wrong to call it poisonous",
+            "That it could replace oxygen in breathing",
+            "That it caused meat to rot faster",
+            "That it could cure tuberculosis"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0096-q2",
+          "prompt": "Why did Davy think nitrous oxide would not suit surgery with heavy bleeding?",
+          "choices": [
+            "He believed it made blood clot too quickly",
+            "He thought patients would wake from the pain",
+            "He believed blood loss would weaken the gas's effect",
+            "He thought surgeons could not get enough of it"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0097",
+      "notification": {
+        "atSeconds": 1890,
+        "beforeEndSeconds": 200
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0097-q1",
+          "prompt": "How did Davy's final miner's lamp keep a mine's gas from exploding?",
+          "choices": [
+            "A thick glass chimney sealed out the gas",
+            "A fine mesh screen kept the flame inside it",
+            "A boy pumped fresh air to the flame",
+            "A shutter closed when gas was near"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0097-q2",
+          "prompt": "What went wrong with Davy's plan to protect copper ship hulls from corrosion?",
+          "choices": [
+            "The copper melted in warm water",
+            "The solder made ships too heavy",
+            "Sailors refused to use the treated ships",
+            "Barnacles stuck to the hulls"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0098",
+      "notification": {
+        "atSeconds": 1950,
+        "beforeEndSeconds": 198
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0098-q1",
+          "prompt": "How did Glidden keep his coiled barbs from sliding along the fence wire?",
+          "choices": [
+            "He soldered each barb in place",
+            "He set the barbs into wooden blocks",
+            "He twisted a second wire together with the first",
+            "He bent the barbs around fence posts"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0098-q2",
+          "prompt": "What did rivals Glidden and Hash help build together in the 1890s?",
+          "choices": [
+            "A teacher-training school in DeKalb",
+            "A railroad station",
+            "A barbed wire factory",
+            "A hospital for the town"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0099",
+      "notification": {
+        "atSeconds": 2280,
+        "beforeEndSeconds": 212
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0099-q1",
+          "prompt": "According to Walton's own account, what gave him the idea that led to linoleum?",
+          "choices": [
+            "A tarred rope on a ship's deck",
+            "A rubber sheet left in the sun",
+            "A sample of oilcloth from a rival mill",
+            "A dried skin on a pot of linseed oil paint"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0099-q2",
+          "prompt": "Why could Walton not stop rivals from selling their own flooring as linoleum?",
+          "choices": [
+            "His patent covered only the cork backing",
+            "He never trademarked the word, so it became a common name",
+            "The court said his invention was not original",
+            "He had sold the name to a French company"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0100",
+      "notification": {
+        "atSeconds": 1800,
+        "beforeEndSeconds": 227
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0100-q1",
+          "prompt": "At twelve, Margaret Knight worked in a cotton mill. What did she invent there?",
+          "choices": [
+            "A faster loom that wove two cloths at once",
+            "A water-powered spinning wheel",
+            "A device to keep loom shuttles from flying off",
+            "A lever that sped up the cotton spools"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0100-q2",
+          "prompt": "Charles Annan claimed Knight's bag machine. How did she win the patent dispute?",
+          "choices": [
+            "A famous judge sided with her on sight",
+            "Annan's own machinist confessed in court",
+            "Her employer bought out Annan's claim",
+            "She showed detailed sketches, notes, and diary entries"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0101",
+      "notification": {
+        "atSeconds": 2700,
+        "beforeEndSeconds": 191
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0101-q1",
+          "prompt": "Le Prince's work transferring photographs onto porcelain helped start which everyday product?",
+          "choices": [
+            "Novelty chinaware",
+            "Picture postcards",
+            "Framed portraits",
+            "Stained glass"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0101-q2",
+          "prompt": "Why did Le Prince drop his sixteen-lens camera for a single lens?",
+          "choices": [
+            "The film kept jamming in the camera",
+            "Sixteen lenses cost too much to build",
+            "Kodak refused to supply film for it",
+            "The shifting angles distorted the projected picture"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0102",
+      "notification": {
+        "atSeconds": 1830,
+        "beforeEndSeconds": 154
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0102-q1",
+          "prompt": "In Diesel's engine, what ignites the fuel?",
+          "choices": [
+            "A spark from a spark plug",
+            "The heat of highly compressed air",
+            "A pilot flame in the cylinder",
+            "A glowing coil inside the piston"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0102-q2",
+          "prompt": "After early reports called him rich and happy, what did news in October 1913 reveal about Diesel?",
+          "choices": [
+            "He had sold his patents to the British government",
+            "His family had refused his fortune",
+            "He was nearly bankrupt after failed investments",
+            "He had left his fortune to engineering schools"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0103",
+      "notification": {
+        "atSeconds": 1440,
+        "beforeEndSeconds": 163
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0103-q1",
+          "prompt": "What did Leo Baekeland's Velox photographic paper let photographers do?",
+          "choices": [
+            "Print on cloudy days, using gas lamps instead of sunlight",
+            "Develop color prints for the first time",
+            "Print photographs without any chemicals",
+            "Take pictures in the dark"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0103-q2",
+          "prompt": "According to the episode, what limited Bakelite and let other plastics overtake it?",
+          "choices": [
+            "It could not be molded into small objects",
+            "It was too expensive to make",
+            "It could not be made in bright colors",
+            "It melted in warm weather"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0104",
+      "notification": {
+        "atSeconds": 1530,
+        "beforeEndSeconds": 249
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0104-q1",
+          "prompt": "Why did the Reverend Edmund Stone think willow bark might cure fevers?",
+          "choices": [
+            "A local healer had recommended it to him",
+            "He had read about it in an ancient Greek text",
+            "Willow bark had cured him of the same fever",
+            "It was bitter and grew where fevers were common"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0104-q2",
+          "prompt": "Which Bayer chemist did a later historian argue deserved credit for aspirin?",
+          "choices": [
+            "Heinrich Dreser",
+            "Arthur Eichengrün",
+            "Thomas MacLagan",
+            "Johann Buchner"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0105",
+      "notification": {
+        "atSeconds": 2070,
+        "beforeEndSeconds": 122
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0105-q1",
+          "prompt": "Why did Clarence Birdseye's fast freezing keep food tasting fresh?",
+          "choices": [
+            "It killed the bacteria that cause spoilage",
+            "It dried the food out before it froze",
+            "Tiny ice crystals did not damage the food's cells",
+            "A layer of wax sealed the flavor in"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0105-q2",
+          "prompt": "In 1929, what happened to Birdseye's struggling freezing company?",
+          "choices": [
+            "Postum bought it for far more than it had recently been worth",
+            "Investors let it fail and he started over in Labrador",
+            "The government took over his patents",
+            "He sold it to a Gloucester fishing firm for a small sum"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0106",
+      "notification": {
+        "atSeconds": 2280,
+        "beforeEndSeconds": 338
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0106-q1",
+          "prompt": "After World War I, how did Midgley go after the engine-knock problem?",
+          "choices": [
+            "He tested crude oil blends from around the world",
+            "He redesigned the shape of the cylinder",
+            "He copied an additive from German aircraft fuel",
+            "He worked through the periodic table, element by element"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0106-q2",
+          "prompt": "What did the episode say pushed carmakers away from leaded gas more than health fears?",
+          "choices": [
+            "Ethanol became cheaper to produce",
+            "Lead destroyed the catalysts in catalytic converters",
+            "Refiners ran short of bromine",
+            "General Motors lost its patent on the additive"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0107",
+      "notification": {
+        "atSeconds": 1110,
+        "beforeEndSeconds": 58
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0107-q1",
+          "prompt": "What did Caligula do early in his reign that made the public happy with him?",
+          "choices": [
+            "He cut the army's pay to lower taxes",
+            "He freed all the slaves in Rome",
+            "He eased Tiberius's taxes and freed prisoners and exiles",
+            "He gave the Senate more power"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0107-q2",
+          "prompt": "After he called off an invasion of Britain, what did Caligula have his soldiers do?",
+          "choices": [
+            "Build a lighthouse on the coast",
+            "Throw spears into the sea",
+            "Burn the ships and march home",
+            "Collect seashells as spoils from defeating Neptune"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0108",
+      "notification": {
+        "atSeconds": 1620,
+        "beforeEndSeconds": 200
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0108-q1",
+          "prompt": "On the ride toward Brittany, what did Charles VI do that began his bouts of madness?",
+          "choices": [
+            "He killed four of his own men with a sword",
+            "He rode off alone and was lost for days",
+            "He accused his brother of poisoning him",
+            "He ordered his own palace burned down"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0108-q2",
+          "prompt": "What did the Treaty of Troyes say about the French throne?",
+          "choices": [
+            "Charles VII would rule France under English guidance",
+            "France would be split between England and Burgundy",
+            "The Duke of Burgundy would become regent for life",
+            "Henry V would inherit France when Charles VI died"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0109",
+      "notification": {
+        "atSeconds": 1320,
+        "beforeEndSeconds": 200
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0109-q1",
+          "prompt": "What did Philip do when he first met Juana, a week before their planned wedding?",
+          "choices": [
+            "Asked her father to cancel the match",
+            "Sent her back to Spain",
+            "Ordered a priest to marry them on the spot",
+            "Made her wait for months before a royal wedding"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0109-q2",
+          "prompt": "How did Juana finally persuade her mother to let her return to Philip?",
+          "choices": [
+            "She refused to eat or sleep and stood outside in the rain",
+            "She promised to give up her claim to the throne",
+            "She sent secret letters to her husband",
+            "She offered to leave her baby son in Burgundy"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0110",
+      "notification": {
+        "atSeconds": 1740,
+        "beforeEndSeconds": 297
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0110-q1",
+          "prompt": "After Philip died, where did Juana order his body to be taken?",
+          "choices": [
+            "Burgundy, his home",
+            "Toledo, the old capital",
+            "Granada, near her mother's tomb",
+            "Tordesillas, beside her own castle"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0110-q2",
+          "prompt": "During the Comunero revolt, how did Juana answer rebels who offered her Castile?",
+          "choices": [
+            "She accepted and ruled for a year",
+            "She told them to ask her father instead",
+            "She asked them to free her daughter",
+            "She sided with her son Charles"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0111",
+      "notification": {
+        "atSeconds": 1560,
+        "beforeEndSeconds": 277
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0111-q1",
+          "prompt": "How did Elizabeth I answer Eric's marriage proposals?",
+          "choices": [
+            "She agreed, but only if he came to England",
+            "She said she had no wish to marry anyone and asked him to stop",
+            "She accepted, but his father forbade the match",
+            "She suggested he marry Mary, Queen of Scots instead"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0111-q2",
+          "prompt": "What did an examination of Eric's remains in the 1950s show?",
+          "choices": [
+            "He had died of an untreated fever",
+            "He had been stabbed in his cell",
+            "He had died of arsenic poisoning",
+            "He had survived in prison for a decade longer than recorded"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0112",
+      "notification": {
+        "atSeconds": 1410,
+        "beforeEndSeconds": 148
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0112-q1",
+          "prompt": "Why was Ludwig disappointed with the new German Empire?",
+          "choices": [
+            "Prussia refused to send him an army",
+            "Bismarck had taken Bavaria's land",
+            "The Kaiser demanded he give up his castles",
+            "He became a figurehead and had hoped to share the crown"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0112-q2",
+          "prompt": "How did Ludwig's family have him removed as king?",
+          "choices": [
+            "Doctors declared him insane without examining him",
+            "A vote of the Bavarian parliament",
+            "A military coup led by his brother Otto",
+            "Bismarck forced him to abdicate"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0113",
+      "notification": {
+        "atSeconds": 810,
+        "beforeEndSeconds": 54
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0113-q1",
+          "prompt": "What made the salt law especially galling for laborers working near the coast?",
+          "choices": [
+            "Salt could only be sold by British merchants",
+            "Gathering salt from nearby natural deposits was illegal",
+            "Workers were paid in salt that was then taxed",
+            "The tax was higher on the coast than inland"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0113-q2",
+          "prompt": "Why did Gandhi make his march to the sea slowly, stopping in villages?",
+          "choices": [
+            "His doctors had told him to rest often",
+            "He was waiting for the viceroy's reply",
+            "He wanted reporters to keep up and cover each day",
+            "He had to avoid British soldiers"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0114",
+      "notification": {
+        "atSeconds": 1260,
+        "beforeEndSeconds": 272
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0114-q1",
+          "prompt": "How did Desmond Doss serve in the army without carrying a weapon?",
+          "choices": [
+            "As a chaplain's assistant",
+            "As a medic",
+            "As a driver for the supply corps",
+            "As a cook in the base kitchens"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0114-q2",
+          "prompt": "When Doss was finally being carried off the field after his leg wounds, what did he do?",
+          "choices": [
+            "Refused to leave until the ridge was clear",
+            "Walked on his own to the aid station",
+            "Got off the litter so another wounded man could be treated",
+            "Handed his medical bag to another medic"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0115",
+      "notification": {
+        "atSeconds": 2100,
+        "beforeEndSeconds": 198
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0115-q1",
+          "prompt": "Which famous Black athlete did a House committee bring in to testify against Paul Robeson in 1949?",
+          "choices": [
+            "Joe Louis",
+            "Jackie Robinson",
+            "Jesse Owens",
+            "Walter White"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0115-q2",
+          "prompt": "How did organizers protect the rescheduled Robeson concert on September 4?",
+          "choices": [
+            "Union members formed a human wall around the crowd",
+            "They hired extra state troopers",
+            "They moved it to a hidden location",
+            "They canceled it and recorded an album instead"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0116",
+      "notification": {
+        "atSeconds": 1020,
+        "beforeEndSeconds": 199
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0116-q1",
+          "prompt": "At her trial, why did Rosa Parks's lawyers put up little defense against the charge?",
+          "choices": [
+            "She had asked them not to fight it",
+            "A guilty verdict could then be appealed",
+            "The judge had already ruled against her",
+            "They wanted to protect the boycott's leaders"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0116-q2",
+          "prompt": "Why was Rosa Parks not a plaintiff in the Supreme Court case that ended bus segregation?",
+          "choices": [
+            "She faced other charges, and lawyers kept the cases apart",
+            "She had already left Montgomery for Detroit",
+            "She had refused to join a lawsuit",
+            "The court only allowed local bus drivers to sue"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "stuff-you-missed-in-history-class-e0117",
+      "notification": {
+        "atSeconds": 1080,
+        "beforeEndSeconds": 132
+      },
+      "questions": [
+        {
+          "id": "stuff-you-missed-in-history-class-e0117-q1",
+          "prompt": "What were Cardinal Richelieu's two main goals?",
+          "choices": [
+            "Absolute monarchy at home, and break Habsburg power",
+            "Convert the Huguenots and move the capital to Lyon",
+            "Win Italian lands and reform the French church",
+            "Crown Gaston king and end the Thirty Years' War"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "stuff-you-missed-in-history-class-e0117-q2",
+          "prompt": "What made the Marquis de Cinq-Mars's 1642 plot so serious?",
+          "choices": [
+            "He had poisoned the cardinal's food",
+            "He seized the king's young son",
+            "He signed a secret treaty promising Spanish troops and money",
+            "He had armed the Huguenots at La Rochelle"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "unsung-history-e0001",
+      "notification": {
+        "atSeconds": 2863,
+        "beforeEndSeconds": 127
+      },
+      "questions": [
+        {
+          "id": "unsung-history-e0001-q1",
+          "prompt": "Which Phillis Wheatley poem first made her famous beyond Boston?",
+          "choices": [
+            "A poem to the Earl of Dartmouth",
+            "A poem for George Washington",
+            "A poem about two Nantucket merchants and a storm",
+            "An elegy for the preacher George Whitefield"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "unsung-history-e0001-q2",
+          "prompt": "Where was Phillis Wheatley's husband, John Peters, when she died in 1784?",
+          "choices": [
+            "At sea on a merchant ship",
+            "Away serving in the army",
+            "In debtors' prison",
+            "Settling a farm in Rhode Island"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "unsung-history-e0002",
+      "notification": {
+        "atSeconds": 3219,
+        "beforeEndSeconds": 97
+      },
+      "questions": [
+        {
+          "id": "unsung-history-e0002-q1",
+          "prompt": "How did Thomas Smallwood win his freedom from slavery?",
+          "choices": [
+            "He escaped to Canada on a ship",
+            "He bought himself free with money from abolitionists",
+            "He worked off a $500 price, and John Ferguson freed him at 30",
+            "He was freed in the will of an enslaver"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "unsung-history-e0002-q2",
+          "prompt": "According to Scott Shane, what often pushed enslaved people to risk running north?",
+          "choices": [
+            "News that war was coming to Maryland",
+            "A letter from a relative in Canada",
+            "A fresh wave of Quaker meetings in Pennsylvania",
+            "Fear of being sold south by an enslaver or trader"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "unsung-history-e0003",
+      "notification": {
+        "atSeconds": 2283,
+        "beforeEndSeconds": 61
+      },
+      "questions": [
+        {
+          "id": "unsung-history-e0003-q1",
+          "prompt": "Why did the military give no flag or funeral payment when WASP pilots were killed in accidents?",
+          "choices": [
+            "The deaths were ruled to be the pilots' own fault",
+            "The WASP were civilians, not part of the military",
+            "The families had signed away those honors",
+            "Wartime rules covered only combat deaths"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "unsung-history-e0003-q2",
+          "prompt": "According to Landdeck, why did the 1944 bill to bring the WASP into the military fail?",
+          "choices": [
+            "Women would be replacing men, not freeing them for other duties",
+            "The women's own leaders opposed joining the army",
+            "The war was lost and funds were cut",
+            "The Women's Army Corps refused to take them"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "episodeID": "unsung-history-e0005",
+      "notification": {
+        "atSeconds": 2088,
+        "beforeEndSeconds": 212
+      },
+      "questions": [
+        {
+          "id": "unsung-history-e0005-q1",
+          "prompt": "What happened when Gladys Bentley moved her act to a mainstream Broadway venue?",
+          "choices": [
+            "She was booked for a year and sold out",
+            "Complaints about her bawdy act led police to lock the doors",
+            "A fire closed the theater on opening night",
+            "White audiences refused to attend"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "unsung-history-e0005-q2",
+          "prompt": "What does Dr. Woolner say Bentley's 1952 essay \"I Am a Woman Again\" must be read against?",
+          "choices": [
+            "The Great Migration",
+            "The end of Prohibition",
+            "The New Deal clean-up of entertainment",
+            "The Lavender Scare and postwar repression"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "unsung-history-e0006",
+      "notification": {
+        "atSeconds": 2950,
+        "beforeEndSeconds": 92
+      },
+      "questions": [
+        {
+          "id": "unsung-history-e0006-q1",
+          "prompt": "What does the name of the place DuSable settled, Eschecagou, roughly mean?",
+          "choices": [
+            "Land of the wild onions",
+            "Place of the big river",
+            "Shore of the great lake",
+            "Land of the long winter"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "unsung-history-e0006-q2",
+          "prompt": "What did Black Chicagoans do to honor DuSable at the 1933 World's Fair?",
+          "choices": [
+            "Unveiled a bronze statue of him",
+            "Renamed a city street for him",
+            "Opened a museum in his name",
+            "Won an exhibit, with a cabin and pamphlet built in two weeks"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "unsung-history-e0010",
+      "notification": {
+        "atSeconds": 2100,
+        "beforeEndSeconds": 52
+      },
+      "questions": [
+        {
+          "id": "unsung-history-e0010-q1",
+          "prompt": "Why did US Army forces reopen the Piedras Negras bridge in October 1913?",
+          "choices": [
+            "A treaty with Mexico required it",
+            "Texas ranchers needed more laborers",
+            "To let refugees escape the approaching Federales",
+            "The smallpox outbreak had ended"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "unsung-history-e0010-q2",
+          "prompt": "How did author Alda Dobbs confirm her great-grandmother's story of the bridge?",
+          "choices": [
+            "She found it in a book about the Revolution",
+            "She located family records in a border archive",
+            "She interviewed other survivors of the crossing",
+            "She read old Texas newspapers for months until she found it"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "episodeID": "unsung-history-e0011",
+      "notification": {
+        "atSeconds": 2862,
+        "beforeEndSeconds": 65
+      },
+      "questions": [
+        {
+          "id": "unsung-history-e0011-q1",
+          "prompt": "Who taught Cotton Mather about inoculation?",
+          "choices": [
+            "Zabdiel Boylston, a Boston doctor",
+            "Onesimus, a man Mather enslaved",
+            "John Adams, during a trip to Boston",
+            "Edward Jenner, an English physician"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "unsung-history-e0011-q2",
+          "prompt": "According to Wehrman, how did the push to inoculate the Continental Army begin?",
+          "choices": [
+            "Washington knew smallpox best and persuaded the soldiers",
+            "Congress ordered it after the Quebec defeat",
+            "Soldiers demanded it, and Washington came around",
+            "Benjamin Franklin brought the method from France"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "episodeID": "unsung-history-e0012",
+      "notification": {
+        "atSeconds": 2430,
+        "beforeEndSeconds": 264
+      },
+      "questions": [
+        {
+          "id": "unsung-history-e0012-q1",
+          "prompt": "Why did Black AIDS activists start their own organizations early in the crisis?",
+          "choices": [
+            "Early campaigns missed Black communities outside gay areas",
+            "Black churches asked them to leave the larger groups",
+            "Federal funding was only offered to new groups",
+            "Existing groups refused to talk about the disease"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "unsung-history-e0012-q2",
+          "prompt": "Why could women with HIV not get an AIDS diagnosis for the first dozen years?",
+          "choices": [
+            "Doctors refused to test women",
+            "The CDC's definition of AIDS was based on how it showed up in men",
+            "Women's infections were treated as a separate disease",
+            "Hospitals were not allowed to admit women with it"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    }
+  ]
+}
