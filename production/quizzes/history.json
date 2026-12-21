@@ -1,0 +1,12 @@
+{
+  "deploys": [
+    {
+      "catalogVersion": "2026.12.19.1",
+      "deployedAt": "2026-12-21T02:08:00Z",
+      "publishedAt": "2026-12-19T08:00:33Z",
+      "sha256": "e33a9a88b02d2d8f0f4df05040530c39981439cf9b7acfcc490f6093eac0e7aa",
+      "byteCount": 299133,
+      "sourceCommit": "557662ff301c0a37f71a6b46f5534be95f5cfe4b"
+    }
+  ]
+}
