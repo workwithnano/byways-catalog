@@ -39,6 +39,14 @@
       "sha256": "0a6c798121feab2952df06b8d855a313851b5231efbd02c718cd656fa1dd3361",
       "byteCount": 544422,
       "sourceCommit": "f5f5d79f3d8a6aee65361950889764aaeda4dd1f"
+    },
+    {
+      "catalogVersion": "2026.12.24.1",
+      "deployedAt": "2026-12-24T08:34:14Z",
+      "publishedAt": "2026-12-24T08:33:28Z",
+      "sha256": "d537511087d4fe4388e33c92fb51df8fc131a9b5ef4ee2f2c613f388be097e3f",
+      "byteCount": 922719,
+      "sourceCommit": "69eb2d0ea8424536e3682b6050049d4f1f8c01c2"
     }
   ]
 }
