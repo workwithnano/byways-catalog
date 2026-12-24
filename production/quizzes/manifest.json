@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "2026.12.24.1",
-  "publishedAt": "2026-12-24T08:33:28Z",
+  "catalogVersion": "2026.12.24.2",
+  "publishedAt": "2026-12-24T09:50:12Z",
   "minimumAppBuild": 1,
   "format": "single",
   "files": [
     {
       "id": "quizzes",
       "kind": "quizzes",
-      "path": "releases/2026.12.24.1/quizzes.json",
-      "byteCount": 922719,
-      "sha256": "d537511087d4fe4388e33c92fb51df8fc131a9b5ef4ee2f2c613f388be097e3f"
+      "path": "releases/2026.12.24.2/quizzes.json",
+      "byteCount": 1312558,
+      "sha256": "17db2bbe456894d06455c84e0724a42c6dad24d78e5e8a1ea5b85610383bfbd2"
     }
   ]
 }
